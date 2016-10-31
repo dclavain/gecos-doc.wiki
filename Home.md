@@ -1,1 +1,1 @@
-[Gecos V1](./v1-inicio)
+* [Gecos V1](./v1-inicio)
