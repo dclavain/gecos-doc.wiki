@@ -1,8 +1,8 @@
-<a href="./v1-instalacion_como_maquina_fisica" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
-=================================================================================================================
+<a href="#instalando_el_servidor_gecos" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
+==========================================================================================================
 
-<a href="" id="opcion_2instalacion_como_maquina_fisica">Opción 2: Instalación como máquina física</a>
------------------------------------------------------------------------------------------------------
+<a href="#opcion_2instalacion_como_maquina_fisica" id="opcion_2instalacion_como_maquina_fisica">Opción 2: Instalación como máquina física</a>
+---------------------------------------------------------------------------------------------------------------------------------------------
 
 Si esto es demasiado avanzado para usted, pruebe a <a href="./v1-instalacion_como_maquina_virtual" class="wikilink1" title="v1:instalacion_como_maquina_virtual">instalar el servidor GECOS como máquina virtual</a>.
 

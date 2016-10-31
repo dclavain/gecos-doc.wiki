@@ -1,12 +1,12 @@
-<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente_-_modo_fallback" id="usando_el_puesto_de_trabajo_gecos_localmente">Usando el puesto de trabajo GECOS localmente</a>
-==============================================================================================================================================================================
+<a href="#usando_el_puesto_de_trabajo_gecos_localmente" id="usando_el_puesto_de_trabajo_gecos_localmente">Usando el puesto de trabajo GECOS localmente</a>
+==========================================================================================================================================================
 
-<a href="" id="gestion_basica_de_un_puesto_de_trabajo_gecos_-_modo_fallback">Gestión básica de un puesto de trabajo GECOS - Modo Fallback</a>
----------------------------------------------------------------------------------------------------------------------------------------------
+<a href="#gestion_basica_de_un_puesto_de_trabajo_gecos_-_modo_fallback" id="gestion_basica_de_un_puesto_de_trabajo_gecos_-_modo_fallback">Gestión básica de un puesto de trabajo GECOS - Modo Fallback</a>
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Si el puesto de trabajo tiene problemas con la tarjeta gráfica, es posible que arranque en **Modo Fallback**. En este modo algunos efectos visuales están desactivados.
 
-### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente_-_modo_fallback" id="identificacion_login">Identificación (login)</a>
+### <a href="#identificacion_login" id="identificacion_login">Identificación (login)</a>
 
 El primer paso para poder usar el puesto de trabajo GECOS es identificarse. Para ello utilice la pantalla de autenticación que aparece al arrancar el puesto.
 
@@ -28,11 +28,11 @@ Este es el **modo fallback**. Para el **<a href="./v1-usando_el_puesto_de_trabaj
 
 Deberá indicar su nombre de usuario y contraseña. El sistema intentará autenticarse con los datos introducidos, y si son correctos en pocos segundos aparecerá el escritorio.
 
-### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente_-_modo_fallback" id="manejo_del_escritorio_basico">Manejo del escritorio básico</a>
+### <a href="#manejo_del_escritorio_basico" id="manejo_del_escritorio_basico">Manejo del escritorio básico</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-escritorio2.png" class="media" title="gecos-escritorio2.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-escritorio2.png" title="Puesto GECOS de trabajo recién instalado usando el Modo Fallback." alt="Puesto GECOS de trabajo recién instalado usando el Modo Fallback." class="mediaright" width="300" /></a>
 
-#### <a href="" id="barras_de_herramientas">Barras de herramientas</a>
+#### <a href="#barras_de_herramientas" id="barras_de_herramientas">Barras de herramientas</a>
 
 El escritorio del puesto GECOS tiene dos barras de herramientas, una en la parte superior y otra en la inferior.
 
@@ -40,7 +40,7 @@ La barra de herramientas superior contiene los **menús de aplicaciones y lugare
 
 La barra de herramientas inferior se acumulan las **aplicaciones abiertas** en cada momento, de modo que se puede mover de una a otra con facilidad. La parte derecha de esta barra de herramientas contiene accesos a los **escritorios adicionales**.
 
-#### <a href="" id="menu_de_aplicaciones_y_lugares">Menú de aplicaciones y lugares</a>
+#### <a href="#menu_de_aplicaciones_y_lugares" id="menu_de_aplicaciones_y_lugares">Menú de aplicaciones y lugares</a>
 
 El **menú de aplicaciones** de un puesto de trabajo GECOS recién instalado se compone de:
 
@@ -101,7 +101,7 @@ El **menú de aplicaciones** de un puesto de trabajo GECOS recién instalado se 
 
 -   **Conectar con el servidor**: interfaz para conectar con servicios como ssh, FTP o WebDAV.
 
-#### <a href="" id="escritorios_o_areas_de_trabajo_adicionales">Escritorios o áreas de trabajo adicionales</a>
+#### <a href="#escritorios_o_areas_de_trabajo_adicionales" id="escritorios_o_areas_de_trabajo_adicionales">Escritorios o áreas de trabajo adicionales</a>
 
 En la esquina inferior derecha de su pantalla cuenta con cuatro cuadrados que representan cuatro escritorios (el actual más tres adicionales). Puede abrir aplicaciones en cada uno de ellos para organizar mejor las ventanas. A continuación se muestra un ejemplo.
 
@@ -119,7 +119,7 @@ y Nautilus navegando la carpeta personal.</td>
 </tbody>
 </table>
 
-### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente_-_modo_fallback" id="atajos_de_teclado">Atajos de teclado</a>
+### <a href="#atajos_de_teclado" id="atajos_de_teclado">Atajos de teclado</a>
 
 A continuación se detallan los atajos de teclado que están disponibles y las funciones que realizan:
 
@@ -150,9 +150,9 @@ A continuación se detallan los atajos de teclado que están disponibles y las f
 
 Para modificar los atajos de teclado, vaya al menú «Herramientas del sistema», luego a «Configuración del sistema», después a «Teclado» y por último a la pestaña «Atajos». También puede añadir atajos nuevos.
 
-### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente_-_modo_fallback" id="personalizacion">Personalización</a>
+### <a href="#personalizacion" id="personalizacion">Personalización</a>
 
-#### <a href="" id="cambiar_fondo_de_escritorio">Cambiar fondo de escritorio</a>
+#### <a href="#cambiar_fondo_de_escritorio" id="cambiar_fondo_de_escritorio">Cambiar fondo de escritorio</a>
 
 <table>
 <tbody>
@@ -172,7 +172,7 @@ cierre la ventana y el fondo se habrá cambiado.</td>
 </tbody>
 </table>
 
-#### <a href="" id="cambiar_tema_de_escritorio">Cambiar tema de escritorio</a>
+#### <a href="#cambiar_tema_de_escritorio" id="cambiar_tema_de_escritorio">Cambiar tema de escritorio</a>
 
 <table>
 <tbody>
@@ -192,7 +192,7 @@ El diseño de la intefaz habrá cambiado.</td>
 </tbody>
 </table>
 
-### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente_-_modo_fallback" id="programas_basicos_incluidos">Programas básicos incluidos</a>
+### <a href="#programas_basicos_incluidos" id="programas_basicos_incluidos">Programas básicos incluidos</a>
 
 El puesto de trabajo GECOS cuenta con un software base reducido. **Si necesita más aplicaciones, podrá instalarlas desde el Gesto de paquetes Synaptic** o, lo que es más recomendable, a través del servidor GECOS con Kitchen. La siguiente es una lista de las aplicaciones base por defecto:
 
@@ -218,9 +218,9 @@ El puesto de trabajo GECOS cuenta con un software base reducido. **Si necesita m
 
 -   Comandos para configuración y diagnóstico: vim, joe, htop, iotop, iftop, powertop, nmap, netcat, clonezilla, rsync, wget, curl, rar, p7zip, minicom, comgt, wmctrl, dconf-tools (o dconf-editor)
 
-### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente_-_modo_fallback" id="administracion_del_puesto_autonomo">Administración del puesto autónomo</a>
+### <a href="#administracion_del_puesto_autonomo" id="administracion_del_puesto_autonomo">Administración del puesto autónomo</a>
 
-#### <a href="" id="instalacion_desinstalacion_de_software">Instalación/Desinstalación de software</a>
+#### <a href="#instalacion_desinstalacion_de_software" id="instalacion_desinstalacion_de_software">Instalación/Desinstalación de software</a>
 
 El puesto de trabajo GECOS incluye el gestor de paquetes Synaptic (o «Centro de software») que le permite instalar y desinstalar software. Contiene un listado muy completo de aplicaciones de todo tipo. Puede buscarlas a través de su nombre o de la funcionalidad que realizan.
 
@@ -277,7 +277,7 @@ muestra en verde.</td>
 </tbody>
 </table>
 
-#### <a href="" id="gestion_de_usuarios">Gestión de usuarios</a>
+#### <a href="#gestion_de_usuarios" id="gestion_de_usuarios">Gestión de usuarios</a>
 
 Puede hacer gestiones con los usuarios locales, por ejemplo dar de alta, de baja o modificarlos. Para ello debe acceder al apartado «Cuentas de usuario» del siguiente modo.
 
@@ -374,7 +374,7 @@ los ficheros.</td>
 </tbody>
 </table>
 
-### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente_-_modo_fallback" id="apagado">Apagado</a>
+### <a href="#apagado" id="apagado">Apagado</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/fallback-apagar1.png" class="media" title="fallback-apagar1.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/fallback-apagar1.png" title="En el menú, escoja «Apagar» u otra de las opciones." alt="En el menú, escoja «Apagar» u otra de las opciones." class="mediaright" width="300" /></a> <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/fallback-apagar2.png" class="media" title="fallback-apagar2.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/fallback-apagar2.png" title="Aquí tiene algunas más." alt="Aquí tiene algunas más." class="mediaright" width="300" /></a> Las operaciones básicas son suspender, reiniciar y apagar:
 

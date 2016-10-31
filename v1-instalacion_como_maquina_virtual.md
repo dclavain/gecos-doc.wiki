@@ -1,8 +1,8 @@
-<a href="./v1-instalacion_como_maquina_virtual" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
-==================================================================================================================
+<a href="#instalando_el_servidor_gecos" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
+==========================================================================================================
 
-<a href="" id="opcion_1instalacion_como_maquina_virtual">Opción 1: Instalación como máquina virtual</a>
--------------------------------------------------------------------------------------------------------
+<a href="#opcion_1instalacion_como_maquina_virtual" id="opcion_1instalacion_como_maquina_virtual">Opción 1: Instalación como máquina virtual</a>
+------------------------------------------------------------------------------------------------------------------------------------------------
 
 Si es un usuario avanzado puede instalar el <a href="./v1-instalacion_como_maquina_fisica" class="wikilink1" title="v1:instalacion_como_maquina_fisica">servidor GECOS como máquina física</a>.
 
@@ -43,11 +43,11 @@ virtual recién importada aparecerá en el menú.</td>
 
 Una vez hecho esto, la máquina virtual quedará disponible en VirtualBox. Pero antes de iniciarla por primera vez, debe configurar la red.
 
-### <a href="./v1-instalacion_como_maquina_virtual" id="configuracion_de_red">Configuración de red</a>
+### <a href="#configuracion_de_red" id="configuracion_de_red">Configuración de red</a>
 
 A continuación tiene que **ajustar la configuración de red del servidor**. Es posible hacerlo usando un adaptador puente y DHCP o a través de túneles.
 
-#### <a href="" id="opcion_1usando_un_adaptador_puente">Opción 1: Usando un adaptador puente</a>
+#### <a href="#opcion_1usando_un_adaptador_puente" id="opcion_1usando_un_adaptador_puente">Opción 1: Usando un adaptador puente</a>
 
 Si prefiere la opción de **adaptador puente**, abra la configuración de la máquina virtual, desactive los adaptadores 1 y 2 y active el 3. En «Conectado a» escoja `Adaptador puente` y seleccione `eth0` en «Nombre». Despliegue las opciones avanzadas, ponga el «modo promiscuo» como `Permitir todo` y marque la opción de cable conectado. Una vez hecho esto, inicie la máquina virtual y espere unos segundos hasta que salga el login. El usuario y contraseña por defecto son `root` y `gecos`, respectivamente.
 
@@ -69,7 +69,7 @@ el comando <code>ifconfig</code>.</td>
 
 Ahora debe modificar un fichero de configuración de red, puede usar el editor `vi` del siguiente modo: `vi /etc/udev/rules.d/70-persistent-net.rules` Debe deshabilitar las dos primeras interfaces, de modo que añada un carácter `#` al comienzo de cada una de ellas. A continuación, en la última línea modifique el parámetro «NAME» para que su valor sea `eth0`. Lo siguiente que debe hacer para que se apliquen los cambios es reiniciar la máquina virtual con el comando `reboot`. Al iniciar, pedirá de nuevo el usuario y contraseña usados anteriormente y si ejecuta el comando `ifconfig` debería poder ver que la interfaz de red `eth0` ya tiene asignada una dirección IP.
 
-#### <a href="" id="opcion_2usando_tuneles">Opción 2: Usando túneles</a>
+#### <a href="#opcion_2usando_tuneles" id="opcion_2usando_tuneles">Opción 2: Usando túneles</a>
 
 En el caso de querer usar **túneles** debe dejar activados los adaptadores 1 y 2 en la configuración de la máquina virtual, y a continuación deberá redireccionar algunos puertos de la máquina local hacia la máquina virtual. Siguiendo el ejemplo en el que la máquina local tiene IP 10.240.194.5 y la máquina virtual tiene IP 192.168.56.101, los túneles se crearían del siguiente modo:
 

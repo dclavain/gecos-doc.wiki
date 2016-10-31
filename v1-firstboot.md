@@ -1,14 +1,14 @@
-<a href="./v1-firstboot" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-=============================================================================================================
+<a href="#instalando_el_puesto_de_trabajo_gecos" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+=====================================================================================================================================
 
-<a href="" id="firstbootasistente_de_primer_arranque">FirstBoot: asistente de primer arranque</a>
--------------------------------------------------------------------------------------------------
+<a href="#firstbootasistente_de_primer_arranque" id="firstbootasistente_de_primer_arranque">FirstBoot: asistente de primer arranque</a>
+---------------------------------------------------------------------------------------------------------------------------------------
 
 Si en algún momento necesitara relanzar el asistente, este se encuentra en `/usr/bin/firstboot`
 
 Cuando un puesto de trabajo GECOS recién instalado arranca por primera vez, automáticamente se muestra el **asistente de primer arranque o FirstBoot**. Este asistente ayuda al técnico a incluir al puesto de trabajo en la red corporativa, vinculándolo a un servidor de credenciales (LDAP o Directorio Activo) y/o a un servidor GECOS. A continuación se describen todos los pasos del asistente.
 
-El puesto de trabajo debe estar conectado a la red para poder ser configurado correctamente. Si hay un DHCP disponible, la red se configurará automáticamente. Si no, es posible especificar los parámetros en esta pantalla. Si ha creado un <a href="./v1-firstboot#autoconfigautoconfiguracion_inicial_para_puestos" class="wikilink1" title="v1:firstboot ↵">fichero de autoconfiguración con Autoconfig</a>, puede indicar la URL para que el puesto de trabajo GECOS capture la configuración. Esta URL tiene el formato <a href="http://url_del_servidor_gecos/autoconfig-editor/autoconfig-gecos.json" class="uri" class="urlextern" title="http://url_del_servidor_gecos/autoconfig-editor/autoconfig-gecos.json">http://url_del_servidor_gecos/autoconfig-editor/autoconfig-gecos.json</a>. Por seguridad, deberá introducir el usuario y contraseña del servidor GECOS antes de descargar esta autoconfiguración.
+El puesto de trabajo debe estar conectado a la red para poder ser configurado correctamente. Si hay un DHCP disponible, la red se configurará automáticamente. Si no, es posible especificar los parámetros en esta pantalla. Si ha creado un <a href="#autoconfigautoconfiguracion_inicial_para_puestos" class="wikilink1" title="v1:firstboot ↵">fichero de autoconfiguración con Autoconfig</a>, puede indicar la URL para que el puesto de trabajo GECOS capture la configuración. Esta URL tiene el formato <a href="http://url_del_servidor_gecos/autoconfig-editor/autoconfig-gecos.json" class="uri" class="urlextern" title="http://url_del_servidor_gecos/autoconfig-editor/autoconfig-gecos.json">http://url_del_servidor_gecos/autoconfig-editor/autoconfig-gecos.json</a>. Por seguridad, deberá introducir el usuario y contraseña del servidor GECOS antes de descargar esta autoconfiguración.
 
 Si configura la red manualmente, debe marcar la casilla que indica que la conexión estará disponible para todos los usuarios. De no hacerlo así, el equipo sólo tendrá acceso a la red cuando un usuario se identifique, y por tanto no será posible actualizar el sistema al arrancar.
 

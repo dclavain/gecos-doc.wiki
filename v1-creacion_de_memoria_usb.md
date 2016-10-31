@@ -1,8 +1,8 @@
-<a href="./v1-creacion_de_memoria_usb" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-===========================================================================================================================
+<a href="#instalando_el_puesto_de_trabajo_gecos" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+=====================================================================================================================================
 
-<a href="" id="opcion_2creacion_de_memoria_usb">Opción 2: Creación de memoria USB</a>
--------------------------------------------------------------------------------------
+<a href="#opcion_2creacion_de_memoria_usb" id="opcion_2creacion_de_memoria_usb">Opción 2: Creación de memoria USB</a>
+---------------------------------------------------------------------------------------------------------------------
 
 Todo el contenido de la memoria USB será **borrado de manera irrecuperable**.
 

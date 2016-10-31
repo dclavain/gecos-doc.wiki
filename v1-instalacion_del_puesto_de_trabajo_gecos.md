@@ -1,8 +1,8 @@
-<a href="./v1-instalacion_del_puesto_de_trabajo_gecos" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-===========================================================================================================================================
+<a href="#instalando_el_puesto_de_trabajo_gecos" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+=====================================================================================================================================
 
-<a href="" id="instalacion_del_puesto_de_trabajo_gecos">Instalación del puesto de trabajo GECOS</a>
----------------------------------------------------------------------------------------------------
+<a href="#instalacion_del_puesto_de_trabajo_gecos" id="instalacion_del_puesto_de_trabajo_gecos">Instalación del puesto de trabajo GECOS</a>
+-------------------------------------------------------------------------------------------------------------------------------------------
 
 La instalación de GECOS en los puestos de trabajo puede estar a cargo de la empresa que le proporciona el hardware o hacerlo usted mismo.
 

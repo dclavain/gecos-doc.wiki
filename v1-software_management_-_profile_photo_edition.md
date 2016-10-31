@@ -1,23 +1,23 @@
-<a href="./v1-software_management_-_profile_photo_edition" id="recetas">Recetas</a>
-===================================================================================
+<a href="#recetas" id="recetas">Recetas</a>
+===========================================
 
-<a href="" id="software_managementprofile_photo_edition">software_management::profile_photo_edition</a>
--------------------------------------------------------------------------------------------------------
+<a href="#software_managementprofile_photo_edition" id="software_managementprofile_photo_edition">software_management::profile_photo_edition</a>
+------------------------------------------------------------------------------------------------------------------------------------------------
 
 Esta receta **instala o desinstala el perfil de software de retoque fotográfico** que incluye los paquetes `gimp`, `gimp-help-es`, `gimp-help-en`, `inkscape`.
 
-### <a href="./v1-software_management_-_profile_photo_edition" id="asistente">Asistente</a>
+### <a href="#asistente" id="asistente">Asistente</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/photoedition.png" class="media" title="photoedition.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/photoedition.png" class="media" /></a>
 
-### <a href="./v1-software_management_-_profile_photo_edition" id="parametros">Parámetros</a>
+### <a href="#parametros" id="parametros">Parámetros</a>
 
 | Parámetro             | Traducción             | Explicación                                                             |
 |-----------------------|------------------------|-------------------------------------------------------------------------|
 | **Install or remove** | Instalar o desinstalar | `Yes` indica que se instalará el perfil y `No` que será eliminado.      |
 | **Package**           | Paquete                | Paquetes afectados: `gimp`, `gimp-help-es`, `gimp-help-en`, `inkscape`. |
 
-### <a href="./v1-software_management_-_profile_photo_edition" id="implicaciones_de_retirar_la_receta">Implicaciones de retirar la receta</a>
+### <a href="#implicaciones_de_retirar_la_receta" id="implicaciones_de_retirar_la_receta">Implicaciones de retirar la receta</a>
 
 Se recomienda leer los conceptos <a href="./v1-gestion_del_parque_informatico#conceptos_basicos" class="wikilink1" title="v1:gestion_del_parque_informatico">idempotencia y «desvigilancia»</a>.
 

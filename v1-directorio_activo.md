@@ -1,12 +1,12 @@
-<a href="./v1-directorio_activo" id="directorio_activo_active_directory">Directorio Activo / Active Directory</a>
-=================================================================================================================
+<a href="#directorio_activo_active_directory" id="directorio_activo_active_directory">Directorio Activo / Active Directory</a>
+==============================================================================================================================
 
 Los puestos de trabajo GECOS pueden conectarse a un Directorio Activo para validar los usuarios y los accesos a unidades compartidas. Esta conexión, de tipo *Kerberos* es más compleja que la autenticación mediante LDAP, y requiere que varios elementos estén perfectamente configurados para funcionar correctamente.
 
 El asistente de primer arranque (Firstboot) de GECOS realiza toda la configuración automáticamente si se le proporciona el nombre del dominio del Directorio Activo. En casos muy particulares -por ejemplo, para experimentar con un nuevo servidor- puede ser necesario realizar esta configuración a mano, por lo que a continuación se detallan los pasos que conlleva.
 
-<a href="" id="instalacion_del_software">Instalación del software</a>
----------------------------------------------------------------------
+<a href="#instalacion_del_software" id="instalacion_del_software">Instalación del software</a>
+----------------------------------------------------------------------------------------------
 
 La autenticación contra el Directorio Activo se lleva a cabo mediante *Likewise-Open*. Este software está empaquetado en GECOS, por lo que basta con instalarlo con el gestor de paquetes:
 
@@ -16,8 +16,8 @@ Necesitaremos una conexión de red (al menos una con la que podamos llegar hasta
 
 Si el paquete se ha instalado correctamente, obtendremos un nuevo directorio en */opt/likewise*
 
-<a href="" id="conexion_al_servidor_de_directorio_activo">Conexión al servidor de Directorio Activo</a>
--------------------------------------------------------------------------------------------------------
+<a href="#conexion_al_servidor_de_directorio_activo" id="conexion_al_servidor_de_directorio_activo">Conexión al servidor de Directorio Activo</a>
+-------------------------------------------------------------------------------------------------------------------------------------------------
 
 Para vincular un puesto GECOS a un dominio de Directorio Activo, necesitaremos conocer el nombre completo del dominio (el *FQDN*) y un usuario y clave con permisos suficientes para dar de alta equipos el el Directorio Activo. Puede utilizarse el usuario Administrador del dominio, u otro creado específicamente para esto.
 
@@ -43,8 +43,8 @@ Si no funciona, revisaremos estos puntos:
 
 Podemos repetir el comando las veces que sea necesario.
 
-<a href="" id="activacion_de_la_autenticacion">Activación de la autenticación</a>
----------------------------------------------------------------------------------
+<a href="#activacion_de_la_autenticacion" id="activacion_de_la_autenticacion">Activación de la autenticación</a>
+----------------------------------------------------------------------------------------------------------------
 
 Ahora le indicaremos al puesto GECOS que los usuarios harán login contra este Directorio Activo.
 
@@ -56,8 +56,8 @@ Al ejecutarlo mediante *sudo*, tendremos que introducir la clave del administrad
 
 Si reiniciamos el puesto, ahora podremos identificarnos en la pantalla de login con cualquier usuario de Directorio Activo. Si el usuario está en el dominio por defecto, no será necesario especificarlo. Basta con escribir el usuario y la clave.
 
-<a href="" id="comprobaciones">Comprobaciones</a>
--------------------------------------------------
+<a href="#comprobaciones" id="comprobaciones">Comprobaciones</a>
+----------------------------------------------------------------
 
 Si después de reiniciar no podemos entrar con un usuario del Directorio Activo, comprobaremos estos puntos:
 
@@ -88,12 +88,12 @@ root      1246  1121  0 08:34 ?        00:00:01 /opt/likewise/sbin/lsassd --sysl
 
 `/opt/likewise/bin/lw-get-dc-list  midominio.completo.com`
 
-<a href="" id="configuracion_adicional">Configuración Adicional</a>
--------------------------------------------------------------------
+<a href="#configuracion_adicional" id="configuracion_adicional">Configuración Adicional</a>
+-------------------------------------------------------------------------------------------
 
 Con esto habremos configurado básicamente un puesto para poder validar a los usuarios contra el Directorio Activo. Algunos parámetros de la instalación se pueden modificar desde el propio Directorio Activo (si está configurado apropiadamente), desde recetas de Kitchen, o mediante comandos locales.
 
-#### <a href="" id="directorios_de_usuario">Directorios de usuario</a>
+#### <a href="#directorios_de_usuario" id="directorios_de_usuario">Directorios de usuario</a>
 
 Si probamos a entrar con algún usuario veremos que automáticamente se crea un directorio local con un formato un poco especial:
 
@@ -117,7 +117,7 @@ Y podemos verificarlo con:
 
 (para consultar no es necesario utilizar *sudo*)
 
-#### <a href="" id="interprete_de_commandos_shell">Intérprete de commandos (shell)</a>
+#### <a href="#interprete_de_commandos_shell" id="interprete_de_commandos_shell">Intérprete de commandos (shell)</a>
 
 De la misma forma, el intérprete de comandos se puede seleccionar usando un comando similar.
 

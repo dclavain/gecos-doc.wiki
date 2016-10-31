@@ -1,16 +1,16 @@
-<a href="./v1-kitchen_-_administracion" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
-========================================================================================
+<a href="#interfaz_de_kitchen" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
+===============================================================================
 
-<a href="" id="administracion_admin">Administración (Admin)</a>
----------------------------------------------------------------
+<a href="#administracion_admin" id="administracion_admin">Administración (Admin)</a>
+------------------------------------------------------------------------------------
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-admin.png" class="media" title="kitchen-admin.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-admin.png" title="Pestaña de «Administración» en Kitchen." alt="Pestaña de «Administración» en Kitchen." class="mediaright" width="300" /></a>
 
-Desde el panel de **administración** situado en la pestaña «Admin» puede crear, modificar y eliminar <a href="./v1-kitchen_-_administracion#grupos" class="wikilink1" title="v1:kitchen_-_administracion ↵">grupos</a> e <a href="./v1-kitchen_-_administracion#impresoras" class="wikilink1" title="v1:kitchen_-_administracion ↵">impresoras</a>.
+Desde el panel de **administración** situado en la pestaña «Admin» puede crear, modificar y eliminar <a href="#grupos" class="wikilink1" title="v1:kitchen_-_administracion ↵">grupos</a> e <a href="#impresoras" class="wikilink1" title="v1:kitchen_-_administracion ↵">impresoras</a>.
 
-### <a href="./v1-kitchen_-_administracion" id="grupos">Grupos</a>
+### <a href="#grupos" id="grupos">Grupos</a>
 
-#### <a href="" id="crear_un_grupo">Crear un grupo</a>
+#### <a href="#crear_un_grupo" id="crear_un_grupo">Crear un grupo</a>
 
 Para crear un nuevo grupo entre en el menú «Admin», a continuación haga clic en «Groups» y luego en el enlace «New group». Deberá indicar un nombre y descripción para el grupo y elegir qué nodos pertenecerán a él.
 
@@ -33,7 +33,7 @@ añadir a este nuevo grupo y pulse en «Create».</td>
 
 A partir de ahora cuando aplique una receta sobre este grupo, se aplicará sobre todos los nodos del mismo.
 
-#### <a href="" id="agregar_o_eliminar_nodos_de_un_grupo">Agregar o eliminar nodos de un grupo</a>
+#### <a href="#agregar_o_eliminar_nodos_de_un_grupo" id="agregar_o_eliminar_nodos_de_un_grupo">Agregar o eliminar nodos de un grupo</a>
 
 Desde el apartado «Admin», haga clic en el grupo al que desee agregar o eliminar nodos. Aparecerá una pantalla donde podrá hacer los cambios que desee.
 
@@ -57,7 +57,7 @@ los cambios.</td>
 
 Para guardar los cambios pulse el botón «Save».
 
-#### <a href="" id="modificar_un_grupo">Modificar un grupo</a>
+#### <a href="#modificar_un_grupo" id="modificar_un_grupo">Modificar un grupo</a>
 
 Puede modificar un grupo cambiándole el nombre, la descripción o los nodos que pertenecen a él. Desde el apartado «Admin», haga clic en el grupo que desee modificar.
 
@@ -79,7 +79,7 @@ clic en el grupo a modificar.</td>
 
 Para guardar los cambios pulse el botón «Save».
 
-#### <a href="" id="borrar_un_grupo">Borrar un grupo</a>
+#### <a href="#borrar_un_grupo" id="borrar_un_grupo">Borrar un grupo</a>
 
 Si desea borrar un grupo puede hacerlo desde la pestaña «Admin», en el apartado «Groups». Pulse sobre el grupo que desea eliminar, y en la página que se abrirá haga clic en «Delete».
 
@@ -88,13 +88,13 @@ Si desea borrar un grupo puede hacerlo desde la pestaña «Admin», en el aparta
 | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group1.png" class="media" title="delete-group1.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group1.png" title="Paso 1: Abra el grupo que desea eliminar." alt="Paso 1: Abra el grupo que desea eliminar." class="mediacenter" width="300" /></a> | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group2.png" class="media" title="delete-group2.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group2.png" title="Paso 2: Haga clic en «Delete»." alt="Paso 2: Haga clic en «Delete»." class="mediacenter" width="300" /></a> | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group3.png" class="media" title="delete-group3.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group3.png" title="Paso 3: El grupo queda eliminado." alt="Paso 3: El grupo queda eliminado." class="mediacenter" width="300" /></a> |
 | Paso 1: Abra el grupo que desea eliminar.                                                                                                                                                                                                                                                                                                                                         | Paso 2: Haga clic en «Delete».                                                                                                                                                                                                                                                                                                                              | Paso 3: El grupo queda eliminado.                                                                                                                                                                                                                                                                                                                                 |
 
-### <a href="./v1-kitchen_-_administracion" id="impresoras">Impresoras</a>
+### <a href="#impresoras" id="impresoras">Impresoras</a>
 
 Una vez haya configurado la impresora aquí, podrá usarla en la receta <a href="./v1-printers_management_-_automatic_printers" class="wikilink1" title="v1:printers_management_-_automatic_printers">printers_management::automatic_printers</a>.
 
 Desde este apartado podrá configurar nuevas impresoras y modificar o eliminar las existentes.
 
-#### <a href="" id="crear_una_impresora">Crear una impresora</a>
+#### <a href="#crear_una_impresora" id="crear_una_impresora">Crear una impresora</a>
 
 Para crear una impresora, diríjase a la pestaña «Admin» y luego a «Printers». Encontrará un enlace llamado «New printer» para crear nuevas impresoras.
 
@@ -121,7 +121,7 @@ en «New printer».</td>
 | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-printers4.png" class="media" title="kitchen-printers4.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-printers4.png" title="Paso 4: La impresora ha sido creada." alt="Paso 4: La impresora ha sido creada." class="mediacenter" width="300" /></a> |
 | Paso 4: La impresora ha sido creada.                                                                                                                                                                                                                                                                                                                                                |
 
-#### <a href="" id="modificar_una_impresora">Modificar una impresora</a>
+#### <a href="#modificar_una_impresora" id="modificar_una_impresora">Modificar una impresora</a>
 
 Puede modificar la configuración de una impresora desde el mismo apartado «Printers» en el panel de administración. Simplemente haga click en el nombre de la impresora a modificar, haga los cambios que estime oportuno y guárdelos pulsando «Save».
 
@@ -141,7 +141,7 @@ En este caso hemos cambiado la URI.</td>
 </tbody>
 </table>
 
-#### <a href="" id="borrar_una_impresora">Borrar una impresora</a>
+#### <a href="#borrar_una_impresora" id="borrar_una_impresora">Borrar una impresora</a>
 
 También puede eliminar un impresora desde el mismo lugar. Haga click en la impresora a eliminar y luego en «Delete». Le pedirá confirmación de la operación de borrado.
 

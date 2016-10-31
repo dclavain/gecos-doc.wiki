@@ -1,5 +1,5 @@
-<a href="./v1-contact" id="contacto">Contacto</a>
-=================================================
+<a href="#contacto" id="contacto">Contacto</a>
+==============================================
 
 En la página web del proyecto GECOS encontrará diversas maneras de contactar con otros miembros de la comunidad.
 
