@@ -41,15 +41,15 @@ La **administración de GECOS** se lleva a cabo a través de una **interfaz intu
 
 Puede acceder a la <a href="http://forja.guadalinex.org/projects/gecos/" class="urlextern" title="http://forja.guadalinex.org/projects/gecos/">página oficial de GECOS</a> para conocer la última hora sobre el proyecto y descargar el software.
 
-<a href="./v1-inicio" id="requisitos">Requisitos</a>
-====================================================
+Requisitos
+==========
 
 Para instalar un **<a href="./v1-inicio#instalando_el_servidor_gecos" class="wikilink1" title="v1:inicio ↵">servidor GECOS</a>** existen dos opciones: se puede montar como **máquina física** (e instalar y configurar cada una de las aplicaciones y servicios necesarios) o utilizar la **<a href="http://en.wikipedia.org/wiki/es:M%C3%A1quina%20virtual" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:Máquina virtual">máquina virtual</a>** disponible para descarga ya preconfigurada. Esta última es la opción más sencilla y rápida de empezar a trabajar con GECOS. Deberá disponer de <a href="https://www.virtualbox.org/wiki/Downloads" class="urlextern" title="https://www.virtualbox.org/wiki/Downloads">VirtualBox</a> para poder importarla y ejecutarla. Se recomienda que el servidor disponga al menos de 16 GB de disco duro libres (aunque no se ocupa todo el espacio desde un comienzo, sino progresivamente) y de 512 MB de memoria RAM para ejecutarse correctamente (1 GB para alcanzar un rendimiento aceptable del sistema).
 
 Los **requisitos mínimos para los <a href="./v1-inicio#instalando_el_puesto_de_trabajo_gecos" class="wikilink1" title="v1:inicio ↵">puestos de trabajo GECOS</a>** dependerán del software que se quiera instalar posteriormente (ofimática, colaboración, retoque fotográfico, etc), aunque se recomienda que dispongan al menos de un procesador tipo Intel o compatible a 800 MHz, 512 MB de memoria RAM, 8 GB de disco duro y una tarjeta de vídeo con aceleración 3D compatible con <a href="http://en.wikipedia.org/wiki/es:OpenGL" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:OpenGL">OpenGL</a>.
 
-<a href="./v1-inicio" id="como_conseguir_gecos">¿Cómo conseguir GECOS?</a>
-==========================================================================
+¿Cómo conseguir GECOS?
+======================
 
 Puede **conseguir GECOS gratuitamente** desde la siguiente dirección <a href="http://forja.guadalinex.org/webs/gecos/files/" class="uri" class="urlextern" title="http://forja.guadalinex.org/webs/gecos/files/">http://forja.guadalinex.org/webs/gecos/files/</a>. A continuación se describe cada uno de los archivos disponibles para su descarga:
 
@@ -88,13 +88,13 @@ Si en vez de usar la máquina virtual prefiere hacer la **instalación del servi
 
 El siguiente ejemplo instala un servidor GECOS en una distribución Red Hat Enterprise Linux. Proviene del fichero <a href="http://forja.guadalinex.org/svn/gecos/server/RHEL-install-guide" class="urlextern" title="http://forja.guadalinex.org/svn/gecos/server/RHEL-install-guide">RHEL-install-guide</a>, al que se le han traducido los comentarios e introducido otros para mejorar su legibilidad. (<a href="./v1-instalacion_como_maquina_fisica" class="wikilink1" title="v1:instalacion_como_maquina_fisica">Seguir leyendo...</a>)
 
-<a href="./v1-inicio" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-==========================================================================================================
+Instalando el puesto de trabajo GECOS
+=====================================
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto-install1.png" class="media" title="gecos-puesto-install1.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto-install1.png" title="Instalando el puesto de trabajo GECOS." alt="Instalando el puesto de trabajo GECOS." class="mediaright" width="300" /></a> El **puesto de trabajo GECOS** cuenta con un **sistema operativo -tipo GNU/Linux- de escritorio**. Se puede **<a href="http://forja.guadalinex.org/webs/gecos/files/gecos-workstation-latest.iso" class="urlextern" title="http://forja.guadalinex.org/webs/gecos/files/gecos-workstation-latest.iso">descargar gratuitamente</a>** en formato ISO. El sistema operativo para el puesto de trabajo GECOS puede ser preinstalado por el proveedor de hardware o instalarse desde un CD, DVD o memoria USB. Una vez instalado el sistema operativo, el puesto de trabajo se configura -mediante un asistente- la primera vez que se arranca, dando la opción de conectarse al servidor GECOS para su gestión remota.
 
-<a href="" id="opcion_1creacion_de_cd">Opción 1: Creación de CD</a>
--------------------------------------------------------------------
+Opción 1: Creación de CD
+------------------------
 
 Crear un **CD de instalación** para puestos de trabajo GECOS es muy fácil. Sólo tiene que grabar la imagen ISO facilitada, usando algún programa de grabación de CDs. Si utiliza GNU/Linux puede usar Brasero, GnomeBaker o K3B. (<a href="./v1-creacion_de_cd" class="wikilink1" title="v1:creacion_de_cd">Seguir leyendo...</a>)
 
