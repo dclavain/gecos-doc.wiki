@@ -1,8 +1,8 @@
-<a href="#administrando_los_puestos_gecos_remotamente" id="administrando_los_puestos_gecos_remotamente">Administrando los puestos GECOS remotamente</a>
-=======================================================================================================================================================
+<a href="" id="administrando_los_puestos_gecos_remotamente">Administrando los puestos GECOS remotamente</a>
+===========================================================================================================
 
-<a href="#lamadministracion_de_usuarios_y_grupos" id="lamadministracion_de_usuarios_y_grupos">LAM: administración de usuarios y grupos</a>
-------------------------------------------------------------------------------------------------------------------------------------------
+<a href="" id="lamadministracion_de_usuarios_y_grupos">LAM: administración de usuarios y grupos</a>
+---------------------------------------------------------------------------------------------------
 
 Si GECOS llega a entornos donde existe ya algún tipo de directorio de **usuarios y/o grupos**, los puestos GECOS pueden continuar utilizando el LDAP o Directorio Activo existente, de manera transparente.
 
@@ -10,7 +10,7 @@ En los casos en que este sistema de directorios no exista, o que se desee discon
 
 Puede encontrar LAM en la ruta <a href="http://url_del_servidor_GECOS/lam/" class="uri" class="urlextern" title="http://url_del_servidor_GECOS/lam/">http://url_del_servidor_GECOS/lam/</a>
 
-### <a href="#creacion_de_un_grupo" id="creacion_de_un_grupo">Creación de un grupo</a>
+### <a href="" id="creacion_de_un_grupo">Creación de un grupo</a>
 
 Antes de poder dar de alta usuarios, debe crear un grupo al menos donde agregarlos. Para crear un grupo, entre en la sección «LAM» a través del menú GECOS (o directamente con la dirección <a href="https://url_del_servidor/lam/" class="uri" class="urlextern" title="https://url_del_servidor/lam/">https://url_del_servidor/lam/</a>). Le solicitará el usuario y contraseña que por defecto es `admin/gecos`.
 
@@ -41,7 +41,7 @@ para el grupo. Pulse «Guardar».</td>
 
 Finalmente pulse en «Guardar» y el grupo quedará creado.
 
-### <a href="#alta_de_un_usuario" id="alta_de_un_usuario">Alta de un usuario</a>
+### <a href="" id="alta_de_un_usuario">Alta de un usuario</a>
 
 Antes de poder dar de alta usuarios, debe crear al menos un grupo. Vea la sección «<a href="#creacion_de_un_grupo" class="wikilink1" title="v1:administracion_de_usuarios_y_grupos ↵">Creación de un grupo</a>».
 
@@ -102,7 +102,7 @@ correctamente.</td>
 
 Al primer arranque nos aparecerá una pantalla de bienvenida de GECOS indicando que todo ha ido bien.
 
-### <a href="#modificacion_de_las_propiedades_de_un_usuario" id="modificacion_de_las_propiedades_de_un_usuario">Modificación de las propiedades de un usuario</a>
+### <a href="" id="modificacion_de_las_propiedades_de_un_usuario">Modificación de las propiedades de un usuario</a>
 
 Es posible modificar las propiedades de un usuario, para ello solo tiene que pulsar en el icono del lápiz junto al nombre de usuario. A continuación podrá modificiar todos los datos que desee, incluyendo la contraseña.
 
@@ -122,7 +122,7 @@ Después, pulse en «Guardar».</td>
 </tbody>
 </table>
 
-### <a href="#baja_de_un_usuario" id="baja_de_un_usuario">Baja de un usuario</a>
+### <a href="" id="baja_de_un_usuario">Baja de un usuario</a>
 
 Para dar de baja a un usuario, haga clic en el icono con la cruz roja junto al nombre del usuario. Si son varios, en ese caso selecciónelos y pulse el botón «Borrar usuario(s)». Se le pedirá que lo verifique antes de borrarlos, y al finalizar se mostrará un mensaje confirmando el borrado.
 
@@ -136,7 +136,7 @@ Para dar de baja a un usuario, haga clic en el icono con la cruz roja junto al n
 | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/lam-borrar4.png" class="media" title="lam-borrar4.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/lam-borrar4.png" title="Paso 4: Comprobará que no aparece en la lista." alt="Paso 4: Comprobará que no aparece en la lista." class="mediacenter" width="300" /></a> |
 | Paso 4: Comprobará que no aparece en la lista.                                                                                                                                                                                                                                                                                                                                        |
 
-### <a href="#mas_informacion" id="mas_informacion">Más información</a>
+### <a href="" id="mas_informacion">Más información</a>
 
 Puede encontrar más información sobre LAM en su página web: <a href="http://www.ldap-account-manager.org/" class="urlextern" title="http://www.ldap-account-manager.org/">LDAP Account Manager</a>.
 

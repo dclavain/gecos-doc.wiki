@@ -1,8 +1,8 @@
-<a href="#instalando_el_puesto_de_trabajo_gecos" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-=====================================================================================================================================
+<a href="" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+===============================================================================================
 
-<a href="#firstbootasistente_de_primer_arranque" id="firstbootasistente_de_primer_arranque">FirstBoot: asistente de primer arranque</a>
----------------------------------------------------------------------------------------------------------------------------------------
+<a href="" id="firstbootasistente_de_primer_arranque">FirstBoot: asistente de primer arranque</a>
+-------------------------------------------------------------------------------------------------
 
 Si en algún momento necesitara relanzar el asistente, este se encuentra en `/usr/bin/firstboot`
 

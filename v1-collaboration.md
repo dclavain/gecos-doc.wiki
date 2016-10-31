@@ -1,5 +1,5 @@
-<a href="#como_colaborar_con_gecos" id="como_colaborar_con_gecos">¿Cómo colaborar con GECOS?</a>
-================================================================================================
+<a href="" id="como_colaborar_con_gecos">¿Cómo colaborar con GECOS?</a>
+=======================================================================
 
 **GECOS es <a href="http://en.wikipedia.org/wiki/es:Software%20libre" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:Software libre">software libre</a>.** Entre otras ventajas, este tipo de licenciamiento da derecho a modificar y compartir cualquiera de sus desarrollos. Compartir estas mejoras redunda en la calidad de este software y en un rápido avance en usabilidad, funcionalidades, etc.
 

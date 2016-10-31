@@ -1,8 +1,8 @@
-<a href="#interfaz_de_kitchen" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
-===============================================================================
+<a href="" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
+===========================================================
 
-<a href="#grupos_groups" id="grupos_groups">Grupos (Groups)</a>
----------------------------------------------------------------
+<a href="" id="grupos_groups">Grupos (Groups)</a>
+-------------------------------------------------
 
 Recuerde que también puede trabajar <a href="./v1-kitchen_-_puestos_de_trabajo" class="wikilink1" title="v1:kitchen_-_puestos_de_trabajo">a nivel de nodo</a>.
 
@@ -14,14 +14,14 @@ Al grupo `user_management` deberá agregar aquellos nodos que contengan usuarios
 
 Desde la pantalla principal de Kitchen, abra el apartado «Groups» para trabajar directamente con uno de ellos.
 
-### <a href="#miembros_de_un_grupo" id="miembros_de_un_grupo">Miembros de un grupo</a>
+### <a href="" id="miembros_de_un_grupo">Miembros de un grupo</a>
 
 |                                                                                                                                                                                                                                                                                                                                                    |
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/groups-members.png" class="media" title="groups-members.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/groups-members.png" title="Lista de miembros de un grupo." alt="Lista de miembros de un grupo." class="mediacenter" /></a> |
 | Al acceder a un grupo desde la pestaña «Groups», lo primero que nos encontramos es un listado de los miembros de dicho grupo.                                                                                                                                                                                                                      |
 
-### <a href="#lista_de_ejecucion_run_list" id="lista_de_ejecucion_run_list">Lista de ejecución (Run List)</a>
+### <a href="" id="lista_de_ejecucion_run_list">Lista de ejecución (Run List)</a>
 
 Puede consultar la «**<a href="./v1-gestion_del_parque_informatico#recetas" class="wikilink1" title="v1:gestion_del_parque_informatico">Lista de recetas</a>**» disponible junto con una explicación detallada de cada una de ellas.
 
@@ -48,7 +48,7 @@ Las recetas son aplicadas periódicamente (no inmediatamente). Deberá esperar u
 
 **Los nodos tienen prioridad sobre los grupos**: Una receta puede aplicarse a un grupo y también a uno de sus nodos. Si se han configurado estas recetas con parámetros distintos, se aplicarán los del nodo.
 
-### <a href="#administracion_de_grupos" id="administracion_de_grupos">Administración de grupos</a>
+### <a href="" id="administracion_de_grupos">Administración de grupos</a>
 
 Para crear, modificar o eliminar grupos y agregar o eliminar nodos a los mismos, vea <a href="./v1-kitchen_-_administracion" class="wikilink1" title="v1:kitchen_-_administracion">Kitchen - Administración</a>.
 

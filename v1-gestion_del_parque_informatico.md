@@ -1,8 +1,8 @@
-<a href="#administrando_los_puestos_de_trabajo_gecos_remotamente" id="administrando_los_puestos_de_trabajo_gecos_remotamente">Administrando los puestos de trabajo GECOS remotamente</a>
-========================================================================================================================================================================================
+<a href="" id="administrando_los_puestos_de_trabajo_gecos_remotamente">Administrando los puestos de trabajo GECOS remotamente</a>
+=================================================================================================================================
 
-<a href="#kitchengestion_del_parque_informatico" id="kitchengestion_del_parque_informatico">Kitchen: gestión del parque informático</a>
----------------------------------------------------------------------------------------------------------------------------------------
+<a href="" id="kitchengestion_del_parque_informatico">Kitchen: gestión del parque informático</a>
+-------------------------------------------------------------------------------------------------
 
 **Kitchen** es un panel de control simplificado y orientado específicamente a la gestión de un parque microinformático típico. Aprovechando la potencia del gestor de despliegues Chef, pero eliminando su complejidad, Kitchen hace que los procedimientos habituales de un administrador de microinformática sean intuitivos y eficaces.
 
@@ -10,7 +10,7 @@ Kitchen evita desplazamientos, incrementa la productividad, facilita la organiza
 
 Puede encontrar Kitchen en la ruta <a href="http://url_del_servidor_GECOS:3000" class="uri" class="urlextern" title="http://url_del_servidor_GECOS:3000">http://url_del_servidor_GECOS:3000</a>
 
-### <a href="#conceptos_basicos" id="conceptos_basicos">Conceptos básicos</a>
+### <a href="" id="conceptos_basicos">Conceptos básicos</a>
 
 Durante la gestión con Kitchen de su parque informático se encontrará frecuentemente con una serie de **conceptos que conviene conocer**. A continuación se explican los más importantes:
 
@@ -32,29 +32,29 @@ Algunas otros conceptos que conviene conocer:
 
 Puede encontrar más definiciones útiles en el <a href="http://wiki.opscode.com/display/chef/Glossary" class="urlextern" title="http://wiki.opscode.com/display/chef/Glossary">Glosario de Chef</a>.
 
-### <a href="#interfaz_de_kitchen" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
+### <a href="" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-login.png" class="media" title="kitchen-login.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-login.png" title="Pantalla de autenticación de Kitchen." alt="Pantalla de autenticación de Kitchen." class="mediaright" width="300" /></a>
 
 La interfaz de Kitchen se divide en cuatro apartados: **Groups**, **Workstations**, **Users** y **Admin** a través de las cuales puede controlar su parque informático.
 
-#### <a href="#grupos_groups" id="grupos_groups">Grupos (Groups)</a>
+#### <a href="" id="grupos_groups">Grupos (Groups)</a>
 
 Es posible definir **grupos** y facilitar así el trabajo diario con nodos de un mismo tipo. En la pestaña «Groups» encontrará una tabla con todos los grupos existentes y el número de puestos de trabajo que pertenecen a ellos. Los grupos predefinidos son `default_group` y `user_management`. (<a href="./v1-kitchen_-_grupos" class="wikilink1" title="v1:kitchen_-_grupos">Seguir leyendo...</a>)
 
-#### <a href="#puestos_de_trabajo_workstations" id="puestos_de_trabajo_workstations">Puestos de trabajo (Workstations)</a>
+#### <a href="" id="puestos_de_trabajo_workstations">Puestos de trabajo (Workstations)</a>
 
 La información relativa a los **puestos de trabajo** se encuentran en la pestaña «Workstations», en la que puede ver un listado con todos los puestos y sus usuarios. (<a href="./v1-kitchen_-_puestos_de_trabajo" class="wikilink1" title="v1:kitchen_-_puestos_de_trabajo">Seguir leyendo...</a>)
 
-#### <a href="#usuarios_users" id="usuarios_users">Usuarios (Users)</a>
+#### <a href="" id="usuarios_users">Usuarios (Users)</a>
 
 La información relativa a **usuarios** se encuentra en el apartado «Users», donde puede ver un listado con todos los usuarios y a qué nodos pertenecen. Para modificar las preferencias de un usuario, simplemente pulse sobre él y le llevará a una pantalla de configuración. (<a href="./v1-kitchen_-_usuarios" class="wikilink1" title="v1:kitchen_-_usuarios">Seguir leyendo...</a>)
 
-#### <a href="#administracion_admin" id="administracion_admin">Administración (Admin)</a>
+#### <a href="" id="administracion_admin">Administración (Admin)</a>
 
 Desde el panel de **administración** situado en la pestaña «Admin» puede crear, modificar y eliminar grupos e impresoras. (<a href="./v1-kitchen_-_administracion" class="wikilink1" title="v1:kitchen_-_administracion">Seguir leyendo...</a>)
 
-### <a href="#recetas" id="recetas">Recetas</a>
+### <a href="" id="recetas">Recetas</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-recetas.png" class="media" title="kitchen-recetas.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-recetas.png" title="Lista de recetas de Kitchen." alt="Lista de recetas de Kitchen." class="mediaright" width="300" /></a>
 
@@ -74,13 +74,13 @@ Tenga en cuenta las siguientes particularidades:
 
 Si está haciendo pruebas y desea aplicar inmediatamente las recetas a un nodo, puede hacerlo desde la consola de ese nodo con el comando: `sudo chef-client`
 
-#### <a href="#printers_management" id="printers_management">Printers management</a>
+#### <a href="" id="printers_management">Printers management</a>
 
 -   <a href="./v1-printers_management_-_automatic_printers" class="wikilink1" title="v1:printers_management_-_automatic_printers">printers_management::automatic_printers</a>: configuración automática de impresoras
 
 -   <a href="./v1-printers_management_-_manual_printers" class="wikilink1" title="v1:printers_management_-_manual_printers">printers_management::manual_printers</a>: configuración manual de impresoras
 
-#### <a href="#software_management" id="software_management">Software management</a>
+#### <a href="" id="software_management">Software management</a>
 
 -   <a href="./v1-software_management_-_automatic_updates" class="wikilink1" title="v1:software_management_-_automatic_updates">software_management::automatic_updates</a>: actualizaciones automáticas
 
@@ -110,7 +110,7 @@ Hay recetas que no se pueden aplicar a todos los puestos de trabajo de un mismo 
 
 -   <a href="./v1-software_management_-_profile_web_firma" class="wikilink1" title="v1:software_management_-_profile_web_firma">software_management::profile_web_firma</a>: perfil de software web para firma
 
-#### <a href="#workstation_management" id="workstation_management">Workstation management</a>
+#### <a href="" id="workstation_management">Workstation management</a>
 
 -   <a href="./v1-workstation_management_-_extra_groups" class="wikilink1" title="v1:workstation_management_-_extra_groups">workstation_management::extra_groups</a>: añadir o eliminar grupos a un usuario
 

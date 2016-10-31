@@ -1,8 +1,8 @@
-<a href="#administrando_los_puestos_de_trabajo_gecos_remotamente" id="administrando_los_puestos_de_trabajo_gecos_remotamente">Administrando los puestos de trabajo GECOS remotamente</a>
-========================================================================================================================================================================================
+<a href="" id="administrando_los_puestos_de_trabajo_gecos_remotamente">Administrando los puestos de trabajo GECOS remotamente</a>
+=================================================================================================================================
 
-<a href="#autoconfigautoconfiguracion_inicial_para_puestos" id="autoconfigautoconfiguracion_inicial_para_puestos">Autoconfig: autoconfiguración inicial para puestos</a>
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<a href="" id="autoconfigautoconfiguracion_inicial_para_puestos">Autoconfig: autoconfiguración inicial para puestos</a>
+-----------------------------------------------------------------------------------------------------------------------
 
 Para simplificar la instalación de puestos de trabajo GECOS y su configuración inicial, el servidor GECOS dispone de un **editor de parámetros comunes** que permite almacenar estos datos repetitivos para descargarlos en los puestos de trabajo a través de la red. Este editor de parametros se encuentra por defecto en: <a href="http://url_del_servidor_GECOS/autoconfig-editor" class="uri" class="urlextern" title="http://url_del_servidor_GECOS/autoconfig-editor">http://url_del_servidor_GECOS/autoconfig-editor</a>
 
@@ -25,25 +25,25 @@ Active Directory. Configure la dirección del servidor Chef.</td>
 
 Basta con rellenar esta pantalla una sola vez y guardar los datos en el servidor GECOS. Cuando configure por primera vez un puesto de trabajo, sólo tiene que proporcionar la URL del fichero que ha guardado (por defecto es <a href="http://url_del_servidor_GECOS/autoconfig" class="uri" class="urlextern" title="http://url_del_servidor_GECOS/autoconfig">http://url_del_servidor_GECOS/autoconfig</a> / <a href="http://url_del_servidor_GECOS/autoconfig-editor/autoconfig-gecos.json" class="uri" class="urlextern" title="http://url_del_servidor_GECOS/autoconfig-editor/autoconfig-gecos.json">http://url_del_servidor_GECOS/autoconfig-editor/autoconfig-gecos.json</a>).
 
-### <a href="#general" id="general">General</a>
+### <a href="" id="general">General</a>
 
 **Información general** sobre este fichero de configuración GECOS, como su «número de versión» o la organización a la que pertenece.
 
-### <a href="#ldap" id="ldap">LDAP</a>
+### <a href="" id="ldap">LDAP</a>
 
 Este apartado contiene la configuración del servidor **LDAP** en caso de que desee utilizarlo. Los parámetros vienen rellenos por defecto, pero deberá cambiar la «URL del servidor» para que apunte a su servidor LDAP así como la contraseña.
 
-### <a href="#active_directory" id="active_directory">Active Directory</a>
+### <a href="" id="active_directory">Active Directory</a>
 
 Si decide utilizar **Active Directory**, en este apartado deberá rellenar los valores para el «FQDN» y el «servidor DNS del dominio».
 
-### <a href="#chef" id="chef">Chef</a>
+### <a href="" id="chef">Chef</a>
 
 En las opciones de **Chef** debe indicar la «URI del servidor GECOS» así como la «URI del certificado», que encontrará en la ruta <a href="https://url_del_servidor_GECOS/chef-cert" class="uri" class="urlextern" title="https://url_del_servidor_GECOS/chef-cert">https://url_del_servidor_GECOS/chef-cert</a>.
 
 El «Grupo de Chef por defecto asignado a los nodos» se recomienda mantenerlo como `default_group` y no cambiarlo.
 
-### <a href="#ntp" id="ntp">NTP</a>
+### <a href="" id="ntp">NTP</a>
 
 Es necesario que el servidor GECOS y los puestos de trabajo tengan la fecha y hora sincronizadas, ya que las validaciones de certificados entre cliente y servidor no funcionarán si la diferencia temporal es mayor de 5 minutos.
 

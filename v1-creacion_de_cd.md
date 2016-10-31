@@ -1,8 +1,8 @@
-<a href="#instalando_el_puesto_de_trabajo_gecos" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-=====================================================================================================================================
+<a href="" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+===============================================================================================
 
-<a href="#opcion_1creacion_de_cd" id="opcion_1creacion_de_cd">Opción 1: Creación de CD</a>
-------------------------------------------------------------------------------------------
+<a href="" id="opcion_1creacion_de_cd">Opción 1: Creación de CD</a>
+-------------------------------------------------------------------
 
 No basta con grabar tal cual el fichero ISO al CD, debe usar la opción adecuada del programa. En Brasero es «Grabar una imagen».
 

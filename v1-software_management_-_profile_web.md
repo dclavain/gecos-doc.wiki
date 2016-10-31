@@ -1,23 +1,23 @@
-<a href="#recetas" id="recetas">Recetas</a>
-===========================================
+<a href="" id="recetas">Recetas</a>
+===================================
 
-<a href="#software_managementprofile_web" id="software_managementprofile_web">software_management::profile_web</a>
-------------------------------------------------------------------------------------------------------------------
+<a href="" id="software_managementprofile_web">software_management::profile_web</a>
+-----------------------------------------------------------------------------------
 
 Esta receta **instala o desinstala el perfil de software web** que incluye los paquetes `firefox` y `firefox-locale-es`
 
-### <a href="#asistente" id="asistente">Asistente</a>
+### <a href="" id="asistente">Asistente</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/profile_web.png" class="media" title="profile_web.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/profile_web.png" class="media" /></a>
 
-### <a href="#parametros" id="parametros">Parámetros</a>
+### <a href="" id="parametros">Parámetros</a>
 
 | Parámetro             | Traducción             | Explicación                                                        |
 |-----------------------|------------------------|--------------------------------------------------------------------|
 | **Install or remove** | Instalar o desinstalar | `Yes` indica que se instalará el perfil y `No` que será eliminado. |
 | **Package**           | Paquete                | Paquetes afectados: `firefox` y `firefox-locale-es`.               |
 
-### <a href="#implicaciones_de_retirar_la_receta" id="implicaciones_de_retirar_la_receta">Implicaciones de retirar la receta</a>
+### <a href="" id="implicaciones_de_retirar_la_receta">Implicaciones de retirar la receta</a>
 
 Se recomienda leer los conceptos <a href="./v1-gestion_del_parque_informatico#conceptos_basicos" class="wikilink1" title="v1:gestion_del_parque_informatico">idempotencia y «desvigilancia»</a>.
 

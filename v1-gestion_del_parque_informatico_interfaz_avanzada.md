@@ -1,8 +1,8 @@
-<a href="#administrando_los_puestos_gecos_remotamente" id="administrando_los_puestos_gecos_remotamente">Administrando los puestos GECOS remotamente</a>
-=======================================================================================================================================================
+<a href="" id="administrando_los_puestos_gecos_remotamente">Administrando los puestos GECOS remotamente</a>
+===========================================================================================================
 
-<a href="#chefgestion_del_parque_informatico_interfaz_avanzada" id="chefgestion_del_parque_informatico_interfaz_avanzada">Chef: gestión del parque informático (interfaz avanzada)</a>
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<a href="" id="chefgestion_del_parque_informatico_interfaz_avanzada">Chef: gestión del parque informático (interfaz avanzada)</a>
+---------------------------------------------------------------------------------------------------------------------------------
 
 La gestión remota y centralizada de los puestos GECOS se lleva a cabo mediante una potente y versátil aplicación denominada **Chef**. Chef dispone de una interfaz web que facilita un primer acercamiento, pero requiere importantes conocimientos técnicos para ser utilizada apropiadamente.
 
@@ -12,7 +12,7 @@ Puede encontrar Chef en la ruta <a href="http://url_del_servidor_GECOS/" class="
 
 Se recomienda el <a href="./v1-inicio#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
 
-### <a href="#entornos_environments" id="entornos_environments">Entornos (Environments)</a>
+### <a href="" id="entornos_environments">Entornos (Environments)</a>
 
 Este apartado permite controlar diversos **entornos** potenciales, como producción, desarrollo o testing. El predeterminado es `_default`.
 
@@ -20,7 +20,7 @@ Este apartado permite controlar diversos **entornos** potenciales, como producci
 
 Vea la documentación para <a href="http://wiki.opscode.com/display/chef/Environments" class="urlextern" title="http://wiki.opscode.com/display/chef/Environments">Environments</a> de Chef.
 
-### <a href="#busqueda_search" id="busqueda_search">Búsqueda (Search)</a>
+### <a href="" id="busqueda_search">Búsqueda (Search)</a>
 
 Permite hacer **búsquedas** en todos los demás apartados, usando el formato `atributo:valor`.
 
@@ -28,7 +28,7 @@ Permite hacer **búsquedas** en todos los demás apartados, usando el formato `a
 
 Vea la documentación sobre <a href="http://wiki.opscode.com/display/chef/Search" class="urlextern" title="http://wiki.opscode.com/display/chef/Search">Búsquedas</a> de Chef.
 
-### <a href="#estado_status" id="estado_status">Estado (Status)</a>
+### <a href="" id="estado_status">Estado (Status)</a>
 
 Muestra el **estado** actual de los nodos además de información sobre el sistema operativo, el tiempo que llevan funcionando, dirección IP, etc.
 
@@ -44,13 +44,13 @@ Muestra el **estado** actual de los nodos además de información sobre el siste
 | **Last check-in** | Última conexión          | Fecha en la que fue visto por última vez.                                                                                                                                                                                            |
 | **Runlist**       | Lista de ejecuciones     | Listado de recetas asociadas al nodo.                                                                                                                                                                                                |
 
-### <a href="#clientes_clients" id="clientes_clients">Clientes (Clients)</a>
+### <a href="" id="clientes_clients">Clientes (Clients)</a>
 
 Listado de todos los **clientes** y sus certificados, necesarios para que Chef trabaje adecuadamente.
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/chef-clients.png" class="media" title="chef-clients.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/chef-clients.png" class="media" width="900" /></a>
 
-### <a href="#roles_roles" id="roles_roles">Roles (Roles)</a>
+### <a href="" id="roles_roles">Roles (Roles)</a>
 
 Los **roles** predeterminados son `users_managed` y `default_group`.
 
@@ -63,7 +63,7 @@ Los **roles** predeterminados son `users_managed` y `default_group`.
 
 Vea la documentación sobre <a href="http://wiki.opscode.com/display/chef/Roles" class="urlextern" title="http://wiki.opscode.com/display/chef/Roles">Roles</a> de Chef.
 
-### <a href="#nodos_nodes" id="nodos_nodes">Nodos (Nodes)</a>
+### <a href="" id="nodos_nodes">Nodos (Nodes)</a>
 
 Todos los **nodos** que el servidor Chef tiene bajo su control. Puede editar la información relativa a los nodos, crear otros o borrarlos.
 
@@ -71,7 +71,7 @@ Todos los **nodos** que el servidor Chef tiene bajo su control. Puede editar la 
 
 Vea la documentación sobre <a href="http://wiki.opscode.com/display/chef/Nodes" class="urlextern" title="http://wiki.opscode.com/display/chef/Nodes">Nodos</a> de Chef.
 
-### <a href="#recetarios_cookbooks" id="recetarios_cookbooks">Recetarios (Cookbooks)</a>
+### <a href="" id="recetarios_cookbooks">Recetarios (Cookbooks)</a>
 
 Un **recetario** es un conjunto de recetas de temática común, que pueden actualizarse conjuntamente cuando existan nuevas versiones. Este apartado muestra un listado de los recetarios disponibles.
 
@@ -87,7 +87,7 @@ Un **recetario** es un conjunto de recetas de temática común, que pueden actua
 
 Vea la documentación para <a href="http://wiki.opscode.com/display/chef/Cookbooks" class="urlextern" title="http://wiki.opscode.com/display/chef/Cookbooks">Recetarios</a> de Chef.
 
-### <a href="#databags" id="databags">Databags</a>
+### <a href="" id="databags">Databags</a>
 
 Los **databags** almacenan pares `clave-valor` en Chef. Puede listar los databags disponibles o crear otros nuevos.
 
@@ -102,13 +102,13 @@ Los **databags** almacenan pares `clave-valor` en Chef. Puede listar los databag
 
 Vea la documentación para <a href="http://wiki.opscode.com/display/chef/Data+Bags" class="urlextern" title="http://wiki.opscode.com/display/chef/Data+Bags">Databags</a> de Chef.
 
-### <a href="#usuarios_users" id="usuarios_users">Usuarios (Users)</a>
+### <a href="" id="usuarios_users">Usuarios (Users)</a>
 
 Los **usuarios** de la pestaña «Users» son aquellos que tienen acceso la interfaz web de Chef, no hay que confundirlos con los usuarios de los nodos. Puede listarlos, modificarlos o crear otros nuevos.
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/chef-users.png" class="media" title="chef-users.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/chef-users.png" class="media" width="900" /></a>
 
-### <a href="#hardware" id="hardware">Hardware</a>
+### <a href="" id="hardware">Hardware</a>
 
 Detalles sobre el **hardware** de cada uno de los nodos. Esta información es recogida automáticamente, no tiene que inventariarla:
 
@@ -123,7 +123,7 @@ Detalles sobre el **hardware** de cada uno de los nodos. Esta información es re
 | **CPU**           | CPU             | Microprocesador.                      |
 | **Total memory**  | Memoria total   | Memoria RAM total disponible.         |
 
-### <a href="#errores_de_ejecucion_run_errors" id="errores_de_ejecucion_run_errors">Errores de ejecución (Run Errors)</a>
+### <a href="" id="errores_de_ejecucion_run_errors">Errores de ejecución (Run Errors)</a>
 
 Contiene los últimos **errores de ejecución** surgidos durante la aplicación de las recetas. Los campos incluyen:
 
@@ -138,7 +138,7 @@ Contiene los últimos **errores de ejecución** surgidos durante la aplicación 
 | **Message**       | Mensaje              | Mensaje de error.                                           |
 | **Backtrace**     | Traza                | Traza del error (para poder encontrar la fuente del error). |
 
-### <a href="#mas_informacion" id="mas_informacion">Más información</a>
+### <a href="" id="mas_informacion">Más información</a>
 
 Si desea saber más sobre Chef hay extensa información sobre el funcionamiento interno en su página web: <a href="http://wiki.opscode.com/" class="urlextern" title="http://wiki.opscode.com/">OPSCODE Chef</a>.
 
