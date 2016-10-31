@@ -1,4 +1,4 @@
-<a href="" id="que_es_gecos">¿Qué es GECOS?</a>
+<a href="./" id="que_es_gecos">¿Qué es GECOS?</a>
 ===============================================
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/logo-gecos-100px.png" class="media" title="logo-gecos-100px.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/logo-gecos-100px.png" title="Logotipo de GECOS" alt="Logotipo de GECOS" class="mediaright" /></a>
