@@ -190,3 +190,7 @@ Esta **documentación** está en **formato wiki**. Es muy manejable y sobre todo
 Existe un manual para aprender a manejar DokuWiki en la siguiente dirección: <a href="http://www.dokuwiki.org/manual" class="uri" class="urlextern" title="http://www.dokuwiki.org/manual">http://www.dokuwiki.org/manual</a>.
 
 
+
+Esto es una prueba _%$
+======================
+testo
