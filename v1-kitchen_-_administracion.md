@@ -6,7 +6,7 @@
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-admin.png" class="media" title="kitchen-admin.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-admin.png" title="Pestaña de «Administración» en Kitchen." alt="Pestaña de «Administración» en Kitchen." class="mediaright" width="300" /></a>
 
-Desde el panel de **administración** situado en la pestaña «Admin» puede crear, modificar y eliminar <a href="#grupos" class="wikilink1" title="v1:kitchen_-_administracion ↵">grupos</a> e <a href="#impresoras" class="wikilink1" title="v1:kitchen_-_administracion ↵">impresoras</a>.
+Desde el panel de **administración** situado en la pestaña «Admin» puede crear, modificar y eliminar <a href="./v1-kitchen_-_administracion#grupos" class="wikilink1" title="v1:kitchen_-_administracion ↵">grupos</a> e <a href="./v1-kitchen_-_administracion#impresoras" class="wikilink1" title="v1:kitchen_-_administracion ↵">impresoras</a>.
 
 ### <a href="" id="grupos">Grupos</a>
 

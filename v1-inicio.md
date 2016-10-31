@@ -1,7 +1,7 @@
 <a href="" id="que_es_gecos">¿Qué es GECOS?</a>
 ===============================================
 
-<a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/logo-gecos-100px.png" class="media" title="logo-gecos-100px.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/logo-gecos-100px.png" title="Logotipo de GECOS" alt="Logotipo de GECOS" class="mediaright" /></a> **GECOS** (acrónimo de **G**uadalinex **E**scritorio **CO**rporativo e**S**tándar) es una **infraestructura microinformática corporativa basada en software libre**. Se compone de un sistema operativo y un numeroso catálogo de aplicaciones -con licencia libre- para el **<a href="#instalando_el_puesto_de_trabajo_gecos" class="wikilink1" title="v1:inicio ↵">puesto de trabajo</a>**, más un **<a href="#instalando_el_servidor_gecos" class="wikilink1" title="v1:inicio ↵">servidor</a>** capaz de controlar estos puestos remotamente desde una interfaz web centralizada. Las **funcionalidades de GECOS** incluyen:
+<a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/logo-gecos-100px.png" class="media" title="logo-gecos-100px.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/logo-gecos-100px.png" title="Logotipo de GECOS" alt="Logotipo de GECOS" class="mediaright" /></a> **GECOS** (acrónimo de **G**uadalinex **E**scritorio **CO**rporativo e**S**tándar) es una **infraestructura microinformática corporativa basada en software libre**. Se compone de un sistema operativo y un numeroso catálogo de aplicaciones -con licencia libre- para el **<a href="./v1-inicio#instalando_el_puesto_de_trabajo_gecos" class="wikilink1" title="v1:inicio ↵">puesto de trabajo</a>**, más un **<a href="./v1-inicio#instalando_el_servidor_gecos" class="wikilink1" title="v1:inicio ↵">servidor</a>** capaz de controlar estos puestos remotamente desde una interfaz web centralizada. Las **funcionalidades de GECOS** incluyen:
 
 -   Inventariar hardware
 
@@ -27,26 +27,26 @@ de trabajo y un servidor de almacenamiento y directorio (opcionales).</td>
 
 La **administración de GECOS** se lleva a cabo a través de una **interfaz intuitiva** dividida en los siguientes apartados:
 
--   **<a href="#autoconfigautoconfiguracion_inicial_para_puestos" class="wikilink1" title="v1:inicio ↵">Autoconfig</a>**: autoconfiguración inicial para puestos de trabajo.
+-   **<a href="./v1-inicio#autoconfigautoconfiguracion_inicial_para_puestos" class="wikilink1" title="v1:inicio ↵">Autoconfig</a>**: autoconfiguración inicial para puestos de trabajo.
 
--   **<a href="#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio ↵">Kitchen</a>**: gestión del parque informático.
+-   **<a href="./v1-inicio#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio ↵">Kitchen</a>**: gestión del parque informático.
 
--   **<a href="#chefgestion_del_parque_informatico_interfaz_avanzada" class="wikilink1" title="v1:inicio ↵">Chef</a>**: gestión del parque informático (interfaz avanzada).
+-   **<a href="./v1-inicio#chefgestion_del_parque_informatico_interfaz_avanzada" class="wikilink1" title="v1:inicio ↵">Chef</a>**: gestión del parque informático (interfaz avanzada).
 
--   **<a href="#lamadministracion_de_usuarios_y_grupos" class="wikilink1" title="v1:inicio ↵">LAM</a>**: administración de usuarios y grupos.
+-   **<a href="./v1-inicio#lamadministracion_de_usuarios_y_grupos" class="wikilink1" title="v1:inicio ↵">LAM</a>**: administración de usuarios y grupos.
 
--   **<a href="#extploreradministracion_de_archivos_estaticos" class="wikilink1" title="v1:inicio ↵">eXtplorer</a>**: administración de archivos estáticos.
+-   **<a href="./v1-inicio#extploreradministracion_de_archivos_estaticos" class="wikilink1" title="v1:inicio ↵">eXtplorer</a>**: administración de archivos estáticos.
 
--   **<a href="#dokuwikidocumentacion_de_gecos" class="wikilink1" title="v1:inicio ↵">DokuWiki</a>**: un wiki con documentación sobre cómo usar y sacarle provecho a GECOS.
+-   **<a href="./v1-inicio#dokuwikidocumentacion_de_gecos" class="wikilink1" title="v1:inicio ↵">DokuWiki</a>**: un wiki con documentación sobre cómo usar y sacarle provecho a GECOS.
 
 Puede acceder a la <a href="http://forja.guadalinex.org/projects/gecos/" class="urlextern" title="http://forja.guadalinex.org/projects/gecos/">página oficial de GECOS</a> para conocer la última hora sobre el proyecto y descargar el software.
 
 <a href="" id="requisitos">Requisitos</a>
 =========================================
 
-Para instalar un **<a href="#instalando_el_servidor_gecos" class="wikilink1" title="v1:inicio ↵">servidor GECOS</a>** existen dos opciones: se puede montar como **máquina física** (e instalar y configurar cada una de las aplicaciones y servicios necesarios) o utilizar la **<a href="http://en.wikipedia.org/wiki/es:M%C3%A1quina%20virtual" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:Máquina virtual">máquina virtual</a>** disponible para descarga ya preconfigurada. Esta última es la opción más sencilla y rápida de empezar a trabajar con GECOS. Deberá disponer de <a href="https://www.virtualbox.org/wiki/Downloads" class="urlextern" title="https://www.virtualbox.org/wiki/Downloads">VirtualBox</a> para poder importarla y ejecutarla. Se recomienda que el servidor disponga al menos de 16 GB de disco duro libres (aunque no se ocupa todo el espacio desde un comienzo, sino progresivamente) y de 512 MB de memoria RAM para ejecutarse correctamente (1 GB para alcanzar un rendimiento aceptable del sistema).
+Para instalar un **<a href="./v1-inicio#instalando_el_servidor_gecos" class="wikilink1" title="v1:inicio ↵">servidor GECOS</a>** existen dos opciones: se puede montar como **máquina física** (e instalar y configurar cada una de las aplicaciones y servicios necesarios) o utilizar la **<a href="http://en.wikipedia.org/wiki/es:M%C3%A1quina%20virtual" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:Máquina virtual">máquina virtual</a>** disponible para descarga ya preconfigurada. Esta última es la opción más sencilla y rápida de empezar a trabajar con GECOS. Deberá disponer de <a href="https://www.virtualbox.org/wiki/Downloads" class="urlextern" title="https://www.virtualbox.org/wiki/Downloads">VirtualBox</a> para poder importarla y ejecutarla. Se recomienda que el servidor disponga al menos de 16 GB de disco duro libres (aunque no se ocupa todo el espacio desde un comienzo, sino progresivamente) y de 512 MB de memoria RAM para ejecutarse correctamente (1 GB para alcanzar un rendimiento aceptable del sistema).
 
-Los **requisitos mínimos para los <a href="#instalando_el_puesto_de_trabajo_gecos" class="wikilink1" title="v1:inicio ↵">puestos de trabajo GECOS</a>** dependerán del software que se quiera instalar posteriormente (ofimática, colaboración, retoque fotográfico, etc), aunque se recomienda que dispongan al menos de un procesador tipo Intel o compatible a 800 MHz, 512 MB de memoria RAM, 8 GB de disco duro y una tarjeta de vídeo con aceleración 3D compatible con <a href="http://en.wikipedia.org/wiki/es:OpenGL" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:OpenGL">OpenGL</a>.
+Los **requisitos mínimos para los <a href="./v1-inicio#instalando_el_puesto_de_trabajo_gecos" class="wikilink1" title="v1:inicio ↵">puestos de trabajo GECOS</a>** dependerán del software que se quiera instalar posteriormente (ofimática, colaboración, retoque fotográfico, etc), aunque se recomienda que dispongan al menos de un procesador tipo Intel o compatible a 800 MHz, 512 MB de memoria RAM, 8 GB de disco duro y una tarjeta de vídeo con aceleración 3D compatible con <a href="http://en.wikipedia.org/wiki/es:OpenGL" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:OpenGL">OpenGL</a>.
 
 <a href="" id="como_conseguir_gecos">¿Cómo conseguir GECOS?</a>
 ===============================================================
@@ -79,7 +79,7 @@ El **servidor GECOS** deberá instalarlo a partir de la máquina virtual suminis
 
 La **opción más sencilla y rápida** para instalar el servidor GECOS **es usar la máquina virtual** proporcionada para VirtualBox (para ello es necesario instalar <a href="https://www.virtualbox.org/wiki/Downloads" class="urlextern" title="https://www.virtualbox.org/wiki/Downloads">VirtualBox</a> previamente).
 
-Una vez haya descargado la máquina virtual para el servidor GECOS (véase sección «<a href="#como_conseguir_gecos" class="wikilink1" title="v1:inicio ↵">Cómo conseguir GECOS</a>»), deberá importarla a VirtualBox. Para ello, vaya al menú «Archivo», elija «Importar servicio virtualizado» y aparecerá un asistente que le guiará durante el proceso. Simplemente pulse el botón «Seleccionar», busque el fichero .ova descargado y acepte. En la siguiente ventana aparecerá la configuración para esta máquina virtual, deje desmarcado «Reinicializar la dirección MAC de todas las tarjetas de red» y finalmente pulse en «Importar». (<a href="./v1-instalacion_como_maquina_virtual" class="wikilink1" title="v1:instalacion_como_maquina_virtual">Seguir leyendo...</a>)
+Una vez haya descargado la máquina virtual para el servidor GECOS (véase sección «<a href="./v1-inicio#como_conseguir_gecos" class="wikilink1" title="v1:inicio ↵">Cómo conseguir GECOS</a>»), deberá importarla a VirtualBox. Para ello, vaya al menú «Archivo», elija «Importar servicio virtualizado» y aparecerá un asistente que le guiará durante el proceso. Simplemente pulse el botón «Seleccionar», busque el fichero .ova descargado y acepte. En la siguiente ventana aparecerá la configuración para esta máquina virtual, deje desmarcado «Reinicializar la dirección MAC de todas las tarjetas de red» y finalmente pulse en «Importar». (<a href="./v1-instalacion_como_maquina_virtual" class="wikilink1" title="v1:instalacion_como_maquina_virtual">Seguir leyendo...</a>)
 
 <a href="" id="opcion_2instalacion_como_maquina_fisica">Opción 2: Instalación como máquina física</a>
 -----------------------------------------------------------------------------------------------------
@@ -162,7 +162,7 @@ Puede encontrar Kitchen en la ruta <a href="http://url_del_servidor_GECOS:3000" 
 
 La gestión remota y centralizada de los puestos GECOS se lleva a cabo mediante una potente y versátil aplicación denominada **Chef**. Chef dispone de una interfaz web que facilita un primer acercamiento, pero requiere importantes conocimientos técnicos para ser utilizada apropiadamente.
 
-Aunque el servidor GECOS incluye esta interfaz web de Chef como recurso para administradores avanzados, se recomienda el <a href="#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio ↵">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
+Aunque el servidor GECOS incluye esta interfaz web de Chef como recurso para administradores avanzados, se recomienda el <a href="./v1-inicio#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio ↵">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
 
 Puede encontrar Chef en la ruta <a href="http://url_del_servidor_GECOS/" class="uri" class="urlextern" title="http://url_del_servidor_GECOS/">http://url_del_servidor_GECOS/</a> (<a href="./v1-gestion_del_parque_informatico_interfaz_avanzada" class="wikilink1" title="v1:gestion_del_parque_informatico_interfaz_avanzada">Seguir leyendo...</a>)
 
