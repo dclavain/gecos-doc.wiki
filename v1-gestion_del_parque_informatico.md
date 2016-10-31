@@ -1,5 +1,5 @@
-<a href="" id="administrando_los_puestos_de_trabajo_gecos_remotamente">Administrando los puestos de trabajo GECOS remotamente</a>
-=================================================================================================================================
+<a href="./v1-gestion_del_parque_informatico" id="administrando_los_puestos_de_trabajo_gecos_remotamente">Administrando los puestos de trabajo GECOS remotamente</a>
+====================================================================================================================================================================
 
 <a href="" id="kitchengestion_del_parque_informatico">Kitchen: gestión del parque informático</a>
 -------------------------------------------------------------------------------------------------
@@ -10,7 +10,7 @@ Kitchen evita desplazamientos, incrementa la productividad, facilita la organiza
 
 Puede encontrar Kitchen en la ruta <a href="http://url_del_servidor_GECOS:3000" class="uri" class="urlextern" title="http://url_del_servidor_GECOS:3000">http://url_del_servidor_GECOS:3000</a>
 
-### <a href="" id="conceptos_basicos">Conceptos básicos</a>
+### <a href="./v1-gestion_del_parque_informatico" id="conceptos_basicos">Conceptos básicos</a>
 
 Durante la gestión con Kitchen de su parque informático se encontrará frecuentemente con una serie de **conceptos que conviene conocer**. A continuación se explican los más importantes:
 
@@ -32,7 +32,7 @@ Algunas otros conceptos que conviene conocer:
 
 Puede encontrar más definiciones útiles en el <a href="http://wiki.opscode.com/display/chef/Glossary" class="urlextern" title="http://wiki.opscode.com/display/chef/Glossary">Glosario de Chef</a>.
 
-### <a href="" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
+### <a href="./v1-gestion_del_parque_informatico" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-login.png" class="media" title="kitchen-login.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-login.png" title="Pantalla de autenticación de Kitchen." alt="Pantalla de autenticación de Kitchen." class="mediaright" width="300" /></a>
 
@@ -54,7 +54,7 @@ La información relativa a **usuarios** se encuentra en el apartado «Users», d
 
 Desde el panel de **administración** situado en la pestaña «Admin» puede crear, modificar y eliminar grupos e impresoras. (<a href="./v1-kitchen_-_administracion" class="wikilink1" title="v1:kitchen_-_administracion">Seguir leyendo...</a>)
 
-### <a href="" id="recetas">Recetas</a>
+### <a href="./v1-gestion_del_parque_informatico" id="recetas">Recetas</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-recetas.png" class="media" title="kitchen-recetas.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/kitchen-recetas.png" title="Lista de recetas de Kitchen." alt="Lista de recetas de Kitchen." class="mediaright" width="300" /></a>
 

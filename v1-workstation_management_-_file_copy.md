@@ -1,5 +1,5 @@
-<a href="" id="recetas">Recetas</a>
-===================================
+<a href="./v1-workstation_management_-_file_copy" id="recetas">Recetas</a>
+==========================================================================
 
 <a href="" id="workstation_managementfile_copy">workstation_management::file_copy</a>
 -------------------------------------------------------------------------------------
@@ -10,11 +10,11 @@ Recetas relacionadas
 
 Esta receta le permite **copiar uno o más ficheros** a los puestos de trabajo GECOS.
 
-### <a href="" id="asistente">Asistente</a>
+### <a href="./v1-workstation_management_-_file_copy" id="asistente">Asistente</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/file_copy.png" class="media" title="file_copy.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/file_copy.png" class="media" /></a>
 
-### <a href="" id="parametros">Parámetros</a>
+### <a href="./v1-workstation_management_-_file_copy" id="parametros">Parámetros</a>
 
 | Parámetro            | Traducción          | Explicación                                                                                                                                                                                                                                                |
 |----------------------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -25,7 +25,7 @@ Esta receta le permite **copiar uno o más ficheros** a los puestos de trabajo G
 | **Mode**             | Modo                | Permisos de lectura, escritura y ejecución sobre el fichero.                                                                                                                                                                                               |
 | **Overwrite**        | Sobreescribir       | Sobreescribe si existe un fichero con el mismo nombre.                                                                                                                                                                                                     |
 
-### <a href="" id="implicaciones_de_retirar_la_receta">Implicaciones de retirar la receta</a>
+### <a href="./v1-workstation_management_-_file_copy" id="implicaciones_de_retirar_la_receta">Implicaciones de retirar la receta</a>
 
 Se recomienda leer los conceptos <a href="./v1-gestion_del_parque_informatico#conceptos_basicos" class="wikilink1" title="v1:gestion_del_parque_informatico">idempotencia y «desvigilancia»</a>.
 

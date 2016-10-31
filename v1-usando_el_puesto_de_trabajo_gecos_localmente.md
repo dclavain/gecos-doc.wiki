@@ -1,12 +1,12 @@
-<a href="" id="usando_el_puesto_de_trabajo_gecos_localmente">Usando el puesto de trabajo GECOS localmente</a>
-=============================================================================================================
+<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" id="usando_el_puesto_de_trabajo_gecos_localmente">Usando el puesto de trabajo GECOS localmente</a>
+==============================================================================================================================================================
 
 <a href="" id="gestion_basica_de_un_puesto_de_trabajo_gecos">Gestión básica de un puesto de trabajo GECOS</a>
 -------------------------------------------------------------------------------------------------------------
 
 Si ha usado anteriormente un sistema GNU/Linux como Ubuntu o Guadalinex, la **gestión básica de un puesto de trabajo GECOS** es identica a estos. En caso contrario, a continuación puede aprender los aspectos básicos para gestionar el puesto localmente.
 
-### <a href="" id="identificacion_login">Identificación (login)</a>
+### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" id="identificacion_login">Identificación (login)</a>
 
 El primer paso para poder usar el puesto de trabajo GECOS es identificarse. Para ello utilice la pantalla de autenticación que aparece al arrancar el puesto.
 
@@ -28,7 +28,7 @@ Si el puesto de trabajo tiene problemas con la tarjeta gráfica, es posible que 
 
 Deberá indicar su nombre de usuario y contraseña. El sistema intentará autenticarse con los datos introducidos, y si son correctos en pocos segundos aparecerá el escritorio.
 
-### <a href="" id="manejo_del_escritorio_basico">Manejo del escritorio básico</a>
+### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" id="manejo_del_escritorio_basico">Manejo del escritorio básico</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto4.png" class="media" title="gecos-puesto4.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto4.png" title="Puesto GECOS recién instalado" alt="Puesto GECOS recién instalado" class="mediaright" width="300" /></a>
 
@@ -126,7 +126,7 @@ y Nautilus navegando la carpeta personal.</td>
 
 En el ejemplo, hay tres aplicaciones funcionando, dos de ellas en un escritorio y la tercera en otro. Si se fija, los cuadrados de la esquina inferior derecha representan una miniatura de las aplicaciones abiertas.
 
-### <a href="" id="atajos_de_teclado">Atajos de teclado</a>
+### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" id="atajos_de_teclado">Atajos de teclado</a>
 
 A continuación se detallan los atajos de teclado que están disponibles y las funciones que realizan:
 
@@ -157,7 +157,7 @@ A continuación se detallan los atajos de teclado que están disponibles y las f
 
 Para modificar los atajos de teclado, vaya al menú «Herramientas del sistema», luego a «Configuración del sistema», después a «Teclado» y por último a la pestaña «Atajos». También puede añadir atajos nuevos.
 
-### <a href="" id="personalizacion">Personalización</a>
+### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" id="personalizacion">Personalización</a>
 
 #### <a href="" id="cambiar_fondo_de_escritorio">Cambiar fondo de escritorio</a>
 
@@ -203,7 +203,7 @@ El diseño de la intefaz habrá cambiado.</td>
 </tbody>
 </table>
 
-### <a href="" id="programas_basicos_incluidos">Programas básicos incluidos</a>
+### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" id="programas_basicos_incluidos">Programas básicos incluidos</a>
 
 El puesto de trabajo GECOS cuenta con un software base reducido. **Si necesita más aplicaciones, podrá instalarlas desde el Gesto de paquetes Synaptic** o, lo que es más recomendable, a través del servidor GECOS con Kitchen. La siguiente es una lista de las aplicaciones base por defecto:
 
@@ -229,7 +229,7 @@ El puesto de trabajo GECOS cuenta con un software base reducido. **Si necesita m
 
 -   Comandos para configuración y diagnóstico: vim, joe, htop, iotop, iftop, powertop, nmap, netcat, clonezilla, rsync, wget, curl, rar, p7zip, minicom, comgt, wmctrl, dconf-tools (o dconf-editor)
 
-### <a href="" id="administracion_del_puesto_autonomo">Administración del puesto autónomo</a>
+### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" id="administracion_del_puesto_autonomo">Administración del puesto autónomo</a>
 
 #### <a href="" id="instalacion_desinstalacion_de_software">Instalación/Desinstalación de software</a>
 
@@ -385,7 +385,7 @@ los ficheros.</td>
 </tbody>
 </table>
 
-### <a href="" id="apagado">Apagado</a>
+### <a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" id="apagado">Apagado</a>
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto9.png" class="media" title="gecos-puesto9.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto9.png" title="Elija entre suspender, reiniciar o apagar." alt="Elija entre suspender, reiniciar o apagar." class="mediaright" width="300" /></a> <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto8.png" class="media" title="gecos-puesto8.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto8.png" title="El menú hay un apartado llamado «Apagar»." alt="El menú hay un apartado llamado «Apagar»." class="mediaright" width="300" /></a> Las operaciones básicas son suspender, reiniciar y apagar:
 

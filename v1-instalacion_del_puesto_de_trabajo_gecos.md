@@ -1,5 +1,5 @@
-<a href="" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-===============================================================================================
+<a href="./v1-instalacion_del_puesto_de_trabajo_gecos" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+===========================================================================================================================================
 
 <a href="" id="instalacion_del_puesto_de_trabajo_gecos">Instalación del puesto de trabajo GECOS</a>
 ---------------------------------------------------------------------------------------------------

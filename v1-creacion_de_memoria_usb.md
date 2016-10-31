@@ -1,5 +1,5 @@
-<a href="" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-===============================================================================================
+<a href="./v1-creacion_de_memoria_usb" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+===========================================================================================================================
 
 <a href="" id="opcion_2creacion_de_memoria_usb">Opción 2: Creación de memoria USB</a>
 -------------------------------------------------------------------------------------

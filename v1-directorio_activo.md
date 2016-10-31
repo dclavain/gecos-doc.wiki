@@ -1,5 +1,5 @@
-<a href="" id="directorio_activo_active_directory">Directorio Activo / Active Directory</a>
-===========================================================================================
+<a href="./v1-directorio_activo" id="directorio_activo_active_directory">Directorio Activo / Active Directory</a>
+=================================================================================================================
 
 Los puestos de trabajo GECOS pueden conectarse a un Directorio Activo para validar los usuarios y los accesos a unidades compartidas. Esta conexión, de tipo *Kerberos* es más compleja que la autenticación mediante LDAP, y requiere que varios elementos estén perfectamente configurados para funcionar correctamente.
 

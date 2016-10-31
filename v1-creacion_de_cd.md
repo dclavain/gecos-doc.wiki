@@ -1,5 +1,5 @@
-<a href="" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-===============================================================================================
+<a href="./v1-creacion_de_cd" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+==================================================================================================================
 
 <a href="" id="opcion_1creacion_de_cd">Opción 1: Creación de CD</a>
 -------------------------------------------------------------------

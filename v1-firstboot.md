@@ -1,5 +1,5 @@
-<a href="" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-===============================================================================================
+<a href="./v1-firstboot" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+=============================================================================================================
 
 <a href="" id="firstbootasistente_de_primer_arranque">FirstBoot: asistente de primer arranque</a>
 -------------------------------------------------------------------------------------------------

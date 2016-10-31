@@ -1,5 +1,5 @@
-<a href="" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
-===========================================================
+<a href="./v1-kitchen_-_administracion" id="interfaz_de_kitchen">Interfaz de Kitchen</a>
+========================================================================================
 
 <a href="" id="administracion_admin">Administración (Admin)</a>
 ---------------------------------------------------------------
@@ -8,7 +8,7 @@
 
 Desde el panel de **administración** situado en la pestaña «Admin» puede crear, modificar y eliminar <a href="./v1-kitchen_-_administracion#grupos" class="wikilink1" title="v1:kitchen_-_administracion ↵">grupos</a> e <a href="./v1-kitchen_-_administracion#impresoras" class="wikilink1" title="v1:kitchen_-_administracion ↵">impresoras</a>.
 
-### <a href="" id="grupos">Grupos</a>
+### <a href="./v1-kitchen_-_administracion" id="grupos">Grupos</a>
 
 #### <a href="" id="crear_un_grupo">Crear un grupo</a>
 
@@ -88,7 +88,7 @@ Si desea borrar un grupo puede hacerlo desde la pestaña «Admin», en el aparta
 | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group1.png" class="media" title="delete-group1.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group1.png" title="Paso 1: Abra el grupo que desea eliminar." alt="Paso 1: Abra el grupo que desea eliminar." class="mediacenter" width="300" /></a> | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group2.png" class="media" title="delete-group2.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group2.png" title="Paso 2: Haga clic en «Delete»." alt="Paso 2: Haga clic en «Delete»." class="mediacenter" width="300" /></a> | <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group3.png" class="media" title="delete-group3.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/delete-group3.png" title="Paso 3: El grupo queda eliminado." alt="Paso 3: El grupo queda eliminado." class="mediacenter" width="300" /></a> |
 | Paso 1: Abra el grupo que desea eliminar.                                                                                                                                                                                                                                                                                                                                         | Paso 2: Haga clic en «Delete».                                                                                                                                                                                                                                                                                                                              | Paso 3: El grupo queda eliminado.                                                                                                                                                                                                                                                                                                                                 |
 
-### <a href="" id="impresoras">Impresoras</a>
+### <a href="./v1-kitchen_-_administracion" id="impresoras">Impresoras</a>
 
 Una vez haya configurado la impresora aquí, podrá usarla en la receta <a href="./v1-printers_management_-_automatic_printers" class="wikilink1" title="v1:printers_management_-_automatic_printers">printers_management::automatic_printers</a>.
 

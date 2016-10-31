@@ -1,5 +1,5 @@
-<a href="" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
-=============================================================================
+<a href="./v1-instalacion_como_maquina_fisica" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
+=================================================================================================================
 
 <a href="" id="opcion_2instalacion_como_maquina_fisica">Opción 2: Instalación como máquina física</a>
 -----------------------------------------------------------------------------------------------------

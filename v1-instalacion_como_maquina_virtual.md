@@ -1,5 +1,5 @@
-<a href="" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
-=============================================================================
+<a href="./v1-instalacion_como_maquina_virtual" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
+==================================================================================================================
 
 <a href="" id="opcion_1instalacion_como_maquina_virtual">Opción 1: Instalación como máquina virtual</a>
 -------------------------------------------------------------------------------------------------------
@@ -43,7 +43,7 @@ virtual recién importada aparecerá en el menú.</td>
 
 Una vez hecho esto, la máquina virtual quedará disponible en VirtualBox. Pero antes de iniciarla por primera vez, debe configurar la red.
 
-### <a href="" id="configuracion_de_red">Configuración de red</a>
+### <a href="./v1-instalacion_como_maquina_virtual" id="configuracion_de_red">Configuración de red</a>
 
 A continuación tiene que **ajustar la configuración de red del servidor**. Es posible hacerlo usando un adaptador puente y DHCP o a través de túneles.
 

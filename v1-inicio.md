@@ -1,5 +1,5 @@
-<a href="" id="que_es_gecos">¿Qué es GECOS?</a>
-===============================================
+<a href="./v1-inicio" id="que_es_gecos">¿Qué es GECOS?</a>
+==========================================================
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/logo-gecos-100px.png" class="media" title="logo-gecos-100px.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/logo-gecos-100px.png" title="Logotipo de GECOS" alt="Logotipo de GECOS" class="mediaright" /></a> **GECOS** (acrónimo de **G**uadalinex **E**scritorio **CO**rporativo e**S**tándar) es una **infraestructura microinformática corporativa basada en software libre**. Se compone de un sistema operativo y un numeroso catálogo de aplicaciones -con licencia libre- para el **<a href="./v1-inicio#instalando_el_puesto_de_trabajo_gecos" class="wikilink1" title="v1:inicio ↵">puesto de trabajo</a>**, más un **<a href="./v1-inicio#instalando_el_servidor_gecos" class="wikilink1" title="v1:inicio ↵">servidor</a>** capaz de controlar estos puestos remotamente desde una interfaz web centralizada. Las **funcionalidades de GECOS** incluyen:
 
@@ -41,15 +41,15 @@ La **administración de GECOS** se lleva a cabo a través de una **interfaz intu
 
 Puede acceder a la <a href="http://forja.guadalinex.org/projects/gecos/" class="urlextern" title="http://forja.guadalinex.org/projects/gecos/">página oficial de GECOS</a> para conocer la última hora sobre el proyecto y descargar el software.
 
-<a href="" id="requisitos">Requisitos</a>
-=========================================
+<a href="./v1-inicio" id="requisitos">Requisitos</a>
+====================================================
 
 Para instalar un **<a href="./v1-inicio#instalando_el_servidor_gecos" class="wikilink1" title="v1:inicio ↵">servidor GECOS</a>** existen dos opciones: se puede montar como **máquina física** (e instalar y configurar cada una de las aplicaciones y servicios necesarios) o utilizar la **<a href="http://en.wikipedia.org/wiki/es:M%C3%A1quina%20virtual" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:Máquina virtual">máquina virtual</a>** disponible para descarga ya preconfigurada. Esta última es la opción más sencilla y rápida de empezar a trabajar con GECOS. Deberá disponer de <a href="https://www.virtualbox.org/wiki/Downloads" class="urlextern" title="https://www.virtualbox.org/wiki/Downloads">VirtualBox</a> para poder importarla y ejecutarla. Se recomienda que el servidor disponga al menos de 16 GB de disco duro libres (aunque no se ocupa todo el espacio desde un comienzo, sino progresivamente) y de 512 MB de memoria RAM para ejecutarse correctamente (1 GB para alcanzar un rendimiento aceptable del sistema).
 
 Los **requisitos mínimos para los <a href="./v1-inicio#instalando_el_puesto_de_trabajo_gecos" class="wikilink1" title="v1:inicio ↵">puestos de trabajo GECOS</a>** dependerán del software que se quiera instalar posteriormente (ofimática, colaboración, retoque fotográfico, etc), aunque se recomienda que dispongan al menos de un procesador tipo Intel o compatible a 800 MHz, 512 MB de memoria RAM, 8 GB de disco duro y una tarjeta de vídeo con aceleración 3D compatible con <a href="http://en.wikipedia.org/wiki/es:OpenGL" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:OpenGL">OpenGL</a>.
 
-<a href="" id="como_conseguir_gecos">¿Cómo conseguir GECOS?</a>
-===============================================================
+<a href="./v1-inicio" id="como_conseguir_gecos">¿Cómo conseguir GECOS?</a>
+==========================================================================
 
 Puede **conseguir GECOS gratuitamente** desde la siguiente dirección <a href="http://forja.guadalinex.org/webs/gecos/files/" class="uri" class="urlextern" title="http://forja.guadalinex.org/webs/gecos/files/">http://forja.guadalinex.org/webs/gecos/files/</a>. A continuación se describe cada uno de los archivos disponibles para su descarga:
 
@@ -67,8 +67,8 @@ Puede **conseguir GECOS gratuitamente** desde la siguiente dirección <a href="h
 
 También está disponible un fichero **MD5SUM** que contiene los *hashes* <a href="http://en.wikipedia.org/wiki/es:MD5" class="interwiki iw_wp" title="http://en.wikipedia.org/wiki/es:MD5">MD5</a> para que pueda comprobar que se ha descargado correctamente tanto la máquina virtual como el sistema operativo para puestos de trabajo. Si se encuentra en GNU/Linux, puede comparar los *hashes* ejecutando el siguiente comando en el directorio donde se encuentren los ficheros: `md5sum -c MD5SUM`. La salida de esta comparación debería indicar que «La suma coincide» para cada uno de los ficheros.
 
-<a href="" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
-=============================================================================
+<a href="./v1-inicio" id="instalando_el_servidor_gecos">Instalando el servidor GECOS</a>
+========================================================================================
 
 Se recomienda **cambiar las contraseñas** que vienen por defecto por unas más seguras.
 
@@ -88,8 +88,8 @@ Si en vez de usar la máquina virtual prefiere hacer la **instalación del servi
 
 El siguiente ejemplo instala un servidor GECOS en una distribución Red Hat Enterprise Linux. Proviene del fichero <a href="http://forja.guadalinex.org/svn/gecos/server/RHEL-install-guide" class="urlextern" title="http://forja.guadalinex.org/svn/gecos/server/RHEL-install-guide">RHEL-install-guide</a>, al que se le han traducido los comentarios e introducido otros para mejorar su legibilidad. (<a href="./v1-instalacion_como_maquina_fisica" class="wikilink1" title="v1:instalacion_como_maquina_fisica">Seguir leyendo...</a>)
 
-<a href="" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
-===============================================================================================
+<a href="./v1-inicio" id="instalando_el_puesto_de_trabajo_gecos">Instalando el puesto de trabajo GECOS</a>
+==========================================================================================================
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto-install1.png" class="media" title="gecos-puesto-install1.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto-install1.png" title="Instalando el puesto de trabajo GECOS." alt="Instalando el puesto de trabajo GECOS." class="mediaright" width="300" /></a> El **puesto de trabajo GECOS** cuenta con un **sistema operativo -tipo GNU/Linux- de escritorio**. Se puede **<a href="http://forja.guadalinex.org/webs/gecos/files/gecos-workstation-latest.iso" class="urlextern" title="http://forja.guadalinex.org/webs/gecos/files/gecos-workstation-latest.iso">descargar gratuitamente</a>** en formato ISO. El sistema operativo para el puesto de trabajo GECOS puede ser preinstalado por el proveedor de hardware o instalarse desde un CD, DVD o memoria USB. Una vez instalado el sistema operativo, el puesto de trabajo se configura -mediante un asistente- la primera vez que se arranca, dando la opción de conectarse al servidor GECOS para su gestión remota.
 
@@ -115,8 +115,8 @@ En este punto se considera que ya <a href="./v1-creacion_de_cd" class="wikilink1
 
 Cuando un puesto de trabajo GECOS recién instalado arranca por primera vez, automáticamente se muestra el **asistente de primer arranque o FirstBoot**. Este asistente ayuda al técnico a incluir el equipo nuevo en la red corporativa, vinculándolo a un servidor de credenciales (LDAP o Directorio Activo) y/o a un servidor GECOS. (<a href="./v1-firstboot" class="wikilink1" title="v1:firstboot">Seguir leyendo...</a>)
 
-<a href="" id="usando_el_puesto_gecos_de_trabajo_localmente">Usando el puesto GECOS de trabajo localmente</a>
-=============================================================================================================
+<a href="./v1-inicio" id="usando_el_puesto_gecos_de_trabajo_localmente">Usando el puesto GECOS de trabajo localmente</a>
+========================================================================================================================
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto1.png" class="media" title="gecos-puesto1.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto1.png" title="Puesto GECOS de trabajo recién instalado." alt="Puesto GECOS de trabajo recién instalado." class="mediaright" width="300" /></a> Si ha usado anteriormente un sistema GNU/Linux como Ubuntu o Guadalinex, la **gestión básica de un puesto de trabajo GECOS** es identica a estos. En caso contrario, a continuación puede aprender los aspectos básicos para gestionar el puesto localmente:
 
@@ -136,8 +136,8 @@ Cuando un puesto de trabajo GECOS recién instalado arranca por primera vez, aut
 
 Y mucho más. (<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Seguir leyendo...</a>)
 
-<a href="" id="administrando_los_puestos_de_trabajo_gecos_remotamente">Administrando los puestos de trabajo GECOS remotamente</a>
-=================================================================================================================================
+<a href="./v1-inicio" id="administrando_los_puestos_de_trabajo_gecos_remotamente">Administrando los puestos de trabajo GECOS remotamente</a>
+============================================================================================================================================
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-menu.png" class="media" title="gecos-menu.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-menu.png" title="Menú principal del servidor GECOS" alt="Menú principal del servidor GECOS" class="mediaright" width="300" /></a> Desde el **menú principal de GECOS**, que se encuentra en <a href="https://url_del_servidor_GECOS/menu" class="uri" class="urlextern" title="https://url_del_servidor_GECOS/menu">https://url_del_servidor_GECOS/menu</a>, puede acceder a las siguientes **opciones de administración** para controlar su parque informático.
 
