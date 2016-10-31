@@ -23,7 +23,7 @@ Esta receta le permite **instalar y/o desinstalar uno o varios paquetes** de sof
 
 ### <a href="" id="implicaciones_de_retirar_la_receta">Implicaciones de retirar la receta</a>
 
-Se recomienda leer los conceptos <a href="./v1-gestion_del_parque_informatico#conceptos_basicos" class="wikilink1" title="v1:gestion_del_parque_informatico">idempotencia y «desvigilancia»</a>.
+Se recomienda leer los conceptos <a href="./v1-gestion_del_parque_informatico#conceptos-b%C3%A1sicos" class="wikilink1" title="v1:gestion_del_parque_informatico">idempotencia y «desvigilancia»</a>.
 
 GECOS deja de comprobar que los paquetes indicados están instalados o desinstalados.
 

@@ -8,7 +8,7 @@ Si es un usuario avanzado puede instalar el <a href="./v1-instalacion_como_maqui
 
 La **opción más sencilla y rápida** de instalar el servidor GECOS **es usar la máquina virtual** proporcionada para VirtualBox (para ello es necesario instalar <a href="https://www.virtualbox.org/wiki/Downloads" class="urlextern" title="https://www.virtualbox.org/wiki/Downloads">VirtualBox</a> previamente).
 
-Una vez haya descargado la máquina virtual para el servidor GECOS (véase sección «<a href="./v1-inicio#%C2%BFc%C3%B3mo-conseguir-gecos?" class="wikilink1" title="v1:inicio">Cómo conseguir GECOS</a>»), deberá importarla a VirtualBox. Para ello, vaya al menú «Archivo», elija «Importar servicio virtualizado» y aparecerá un asistente que le guiará durante el proceso. Simplemente pulse el botón «Seleccionar», busque el fichero .ova descargado y acepte. En la siguiente ventana aparecerá la configuración para esta máquina virtual, deje desmarcado «Reinicializar la dirección MAC de todas las tarjetas de red» y finalmente pulse en «Importar».
+Una vez haya descargado la máquina virtual para el servidor GECOS (véase sección «<a href="./v1-inicio#c%C3%B3mo-conseguir-gecos" class="wikilink1" title="v1:inicio">Cómo conseguir GECOS</a>»), deberá importarla a VirtualBox. Para ello, vaya al menú «Archivo», elija «Importar servicio virtualizado» y aparecerá un asistente que le guiará durante el proceso. Simplemente pulse el botón «Seleccionar», busque el fichero .ova descargado y acepte. En la siguiente ventana aparecerá la configuración para esta máquina virtual, deje desmarcado «Reinicializar la dirección MAC de todas las tarjetas de red» y finalmente pulse en «Importar».
 
 <table>
 <tbody>

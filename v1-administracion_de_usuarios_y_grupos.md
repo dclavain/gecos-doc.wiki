@@ -43,7 +43,7 @@ Finalmente pulse en «Guardar» y el grupo quedará creado.
 
 ### <a href="" id="alta_de_un_usuario">Alta de un usuario</a>
 
-Antes de poder dar de alta usuarios, debe crear al menos un grupo. Vea la sección «<a href="#creacion_de_un_grupo" class="wikilink1" title="v1:administracion_de_usuarios_y_grupos ↵">Creación de un grupo</a>».
+Antes de poder dar de alta usuarios, debe crear al menos un grupo. Vea la sección «<a href="#creaci%C3%B3n-de-un-grupo" class="wikilink1" title="v1:administracion_de_usuarios_y_grupos ↵">Creación de un grupo</a>».
 
 Para dar de alta un usuario, vaya a la pestaña «Usuarios» y pulse en «Nuevo usuario». Debe rellenar los campos, al menos los marcados con asterisco (\*) que son obligatorios. La contraseña se configura en «Establecer contraseña» y puede indicar una usted mismo o generar una aleatoria. Cuando haya terminado, presione «Guardar» para almacenar los cambios y dar de alta al usuario.
 

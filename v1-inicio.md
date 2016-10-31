@@ -27,17 +27,17 @@ de trabajo y un servidor de almacenamiento y directorio (opcionales).</td>
 
 La **administración de GECOS** se lleva a cabo a través de una **interfaz intuitiva** dividida en los siguientes apartados:
 
--   **<a href="#autoconfigautoconfiguracion_inicial_para_puestos" class="wikilink1" title="v1:inicio ↵">Autoconfig</a>**: autoconfiguración inicial para puestos de trabajo.
+-   **<a href="#autoconfig-autoconfiguraci%C3%B3n-inicial-para-puestos" class="wikilink1" title="v1:inicio ↵">Autoconfig</a>**: autoconfiguración inicial para puestos de trabajo.
 
--   **<a href="#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio ↵">Kitchen</a>**: gestión del parque informático.
+-   **<a href="#kitchen-gesti%C3%B3n-del-parque-inform%C3%A1tico" class="wikilink1" title="v1:inicio ↵">Kitchen</a>**: gestión del parque informático.
 
--   **<a href="#chefgestion_del_parque_informatico_interfaz_avanzada" class="wikilink1" title="v1:inicio ↵">Chef</a>**: gestión del parque informático (interfaz avanzada).
+-   **<a href="#chef-gesti%C3%B3n-del-parque-inform%C3%A1tico-interfaz-avanzada" class="wikilink1" title="v1:inicio ↵">Chef</a>**: gestión del parque informático (interfaz avanzada).
 
--   **<a href="#lamadministracion_de_usuarios_y_grupos" class="wikilink1" title="v1:inicio ↵">LAM</a>**: administración de usuarios y grupos.
+-   **<a href="#lam-administraci%C3%B3n-de-usuarios-y-grupos" class="wikilink1" title="v1:inicio ↵">LAM</a>**: administración de usuarios y grupos.
 
--   **<a href="#extploreradministracion_de_archivos_estaticos" class="wikilink1" title="v1:inicio ↵">eXtplorer</a>**: administración de archivos estáticos.
+-   **<a href="#extplorer-administraci%C3%B3n-de-archivos-est%C3%A1ticos" class="wikilink1" title="v1:inicio ↵">eXtplorer</a>**: administración de archivos estáticos.
 
--   **<a href="#dokuwikidocumentacion_de_gecos" class="wikilink1" title="v1:inicio ↵">DokuWiki</a>**: un wiki con documentación sobre cómo usar y sacarle provecho a GECOS.
+-   **<a href="#dokuwiki-documentaci%C3%B3n-de-gecos" class="wikilink1" title="v1:inicio ↵">DokuWiki</a>**: un wiki con documentación sobre cómo usar y sacarle provecho a GECOS.
 
 Puede acceder a la <a href="http://forja.guadalinex.org/projects/gecos/" class="urlextern" title="http://forja.guadalinex.org/projects/gecos/">página oficial de GECOS</a> para conocer la última hora sobre el proyecto y descargar el software.
 
@@ -79,7 +79,7 @@ El **servidor GECOS** deberá instalarlo a partir de la máquina virtual suminis
 
 La **opción más sencilla y rápida** para instalar el servidor GECOS **es usar la máquina virtual** proporcionada para VirtualBox (para ello es necesario instalar <a href="https://www.virtualbox.org/wiki/Downloads" class="urlextern" title="https://www.virtualbox.org/wiki/Downloads">VirtualBox</a> previamente).
 
-Una vez haya descargado la máquina virtual para el servidor GECOS (véase sección «<a href="#%C2%BFc%C3%B3mo-conseguir-gecos?" class="wikilink1" title="v1:inicio ↵">Cómo conseguir GECOS</a>»), deberá importarla a VirtualBox. Para ello, vaya al menú «Archivo», elija «Importar servicio virtualizado» y aparecerá un asistente que le guiará durante el proceso. Simplemente pulse el botón «Seleccionar», busque el fichero .ova descargado y acepte. En la siguiente ventana aparecerá la configuración para esta máquina virtual, deje desmarcado «Reinicializar la dirección MAC de todas las tarjetas de red» y finalmente pulse en «Importar». (<a href="./v1-instalacion_como_maquina_virtual" class="wikilink1" title="v1:instalacion_como_maquina_virtual">Seguir leyendo...</a>)
+Una vez haya descargado la máquina virtual para el servidor GECOS (véase sección «<a href="#c%C3%B3mo-conseguir-gecos" class="wikilink1" title="v1:inicio ↵">Cómo conseguir GECOS</a>»), deberá importarla a VirtualBox. Para ello, vaya al menú «Archivo», elija «Importar servicio virtualizado» y aparecerá un asistente que le guiará durante el proceso. Simplemente pulse el botón «Seleccionar», busque el fichero .ova descargado y acepte. En la siguiente ventana aparecerá la configuración para esta máquina virtual, deje desmarcado «Reinicializar la dirección MAC de todas las tarjetas de red» y finalmente pulse en «Importar». (<a href="./v1-instalacion_como_maquina_virtual" class="wikilink1" title="v1:instalacion_como_maquina_virtual">Seguir leyendo...</a>)
 
 <a href="" id="opcion_2instalacion_como_maquina_fisica">Opción 2: Instalación como máquina física</a>
 -----------------------------------------------------------------------------------------------------
@@ -120,17 +120,17 @@ Cuando un puesto de trabajo GECOS recién instalado arranca por primera vez, aut
 
 <a href="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto1.png" class="media" title="gecos-puesto1.png"><img src="https://raw.githubusercontent.com/wiki/dclavain/gecos-doc/images/v1/gecos-puesto1.png" title="Puesto GECOS de trabajo recién instalado." alt="Puesto GECOS de trabajo recién instalado." class="mediaright" width="300" /></a> Si ha usado anteriormente un sistema GNU/Linux como Ubuntu o Guadalinex, la **gestión básica de un puesto de trabajo GECOS** es identica a estos. En caso contrario, a continuación puede aprender los aspectos básicos para gestionar el puesto localmente:
 
--   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#identificacion_login" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Identificación</a>**
+-   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#identificaci%C3%B3n-login" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Identificación</a>**
 
--   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#manejo_del_escritorio_basico" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Manejo del escritorio básico</a>**
+-   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#manejo-del-escritorio-b%C3%A1sico" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Manejo del escritorio básico</a>**
 
--   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#atajos_de_teclado" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Atajos de teclado</a>**
+-   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#atajos-de-teclado" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Atajos de teclado</a>**
 
--   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#personalizacion" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Personalización</a>**
+-   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#personalizaci%C3%B3n" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Personalización</a>**
 
--   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#programas_basicos_incluidos" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Programas básicos incluidos</a>**
+-   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#programas-b%C3%A1sicos-incluidos" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Programas básicos incluidos</a>**
 
--   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#administracion_del_puesto_autonomo" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Administración del puesto autónomo</a>**
+-   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#administraci%C3%B3n-del-puesto-aut%C3%B3nomo" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Administración del puesto autónomo</a>**
 
 -   **<a href="./v1-usando_el_puesto_de_trabajo_gecos_localmente#apagado" class="wikilink1" title="v1:usando_el_puesto_de_trabajo_gecos_localmente">Apagado</a>**
 
@@ -162,7 +162,7 @@ Puede encontrar Kitchen en la ruta <a href="http://url_del_servidor_GECOS:3000" 
 
 La gestión remota y centralizada de los puestos GECOS se lleva a cabo mediante una potente y versátil aplicación denominada **Chef**. Chef dispone de una interfaz web que facilita un primer acercamiento, pero requiere importantes conocimientos técnicos para ser utilizada apropiadamente.
 
-Aunque el servidor GECOS incluye esta interfaz web de Chef como recurso para administradores avanzados, se recomienda el <a href="#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio ↵">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
+Aunque el servidor GECOS incluye esta interfaz web de Chef como recurso para administradores avanzados, se recomienda el <a href="#kitchen-gesti%C3%B3n-del-parque-inform%C3%A1tico" class="wikilink1" title="v1:inicio ↵">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
 
 Puede encontrar Chef en la ruta <a href="http://url_del_servidor_GECOS/" class="uri" class="urlextern" title="http://url_del_servidor_GECOS/">http://url_del_servidor_GECOS/</a> (<a href="./v1-gestion_del_parque_informatico_interfaz_avanzada" class="wikilink1" title="v1:gestion_del_parque_informatico_interfaz_avanzada">Seguir leyendo...</a>)
 
@@ -190,7 +190,3 @@ Esta **documentación** está en **formato wiki**. Es muy manejable y sobre todo
 Existe un manual para aprender a manejar DokuWiki en la siguiente dirección: <a href="http://www.dokuwiki.org/manual" class="uri" class="urlextern" title="http://www.dokuwiki.org/manual">http://www.dokuwiki.org/manual</a>.
 
 
-
-Esto es una prueba _%$
-======================
-testo

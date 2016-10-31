@@ -46,7 +46,7 @@ Es posible definir la **página de inicio** del navegador.
 
 ### <a href="" id="fondo_de_escritorio_background">Fondo de escritorio (background)</a>
 
-Puede poner como **fondo de escritorio** la imagen que desee, simplemente incluya la URL donde se encuentra el fichero de imagen para que pueda ser descargado. Para esto es útil usar <a href="./v1-inicio#extploreradministracion_de_archivos_estaticos" class="wikilink1" title="v1:inicio">eXplorer</a>.
+Puede poner como **fondo de escritorio** la imagen que desee, simplemente incluya la URL donde se encuentra el fichero de imagen para que pueda ser descargado. Para esto es útil usar <a href="./v1-inicio#extplorer-administraci%C3%B3n-de-archivos-est%C3%A1ticos" class="wikilink1" title="v1:inicio">eXplorer</a>.
 
 | Parámetro           | Traducción       | Explicación                                            |
 |---------------------|------------------|--------------------------------------------------------|

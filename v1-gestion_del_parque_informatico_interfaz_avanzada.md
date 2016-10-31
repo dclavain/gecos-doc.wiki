@@ -6,11 +6,11 @@
 
 La gestión remota y centralizada de los puestos GECOS se lleva a cabo mediante una potente y versátil aplicación denominada **Chef**. Chef dispone de una interfaz web que facilita un primer acercamiento, pero requiere importantes conocimientos técnicos para ser utilizada apropiadamente.
 
-Aunque el servidor GECOS incluye esta interfaz web de Chef como recurso para administradores avanzados, se recomienda el <a href="./v1-inicio#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
+Aunque el servidor GECOS incluye esta interfaz web de Chef como recurso para administradores avanzados, se recomienda el <a href="./v1-inicio#kitchen-gesti%C3%B3n-del-parque-inform%C3%A1tico" class="wikilink1" title="v1:inicio">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
 
 Puede encontrar Chef en la ruta <a href="http://url_del_servidor_GECOS/" class="uri" class="urlextern" title="http://url_del_servidor_GECOS/">http://url_del_servidor_GECOS/</a>
 
-Se recomienda el <a href="./v1-inicio#kitchengestion_del_parque_informatico" class="wikilink1" title="v1:inicio">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
+Se recomienda el <a href="./v1-inicio#kitchen-gesti%C3%B3n-del-parque-inform%C3%A1tico" class="wikilink1" title="v1:inicio">uso de Kitchen</a> para el trabajo diario de los puestos remotos.
 
 ### <a href="" id="entornos_environments">Entornos (Environments)</a>
 
